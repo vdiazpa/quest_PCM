@@ -1,0 +1,14 @@
+{
+    "run_id": "R088",
+    "system": "duke_revised",
+    "simulation_start": "2/10/2023",
+    "horizon_length": 24,
+    "solve_method": "LAZY",
+    "mipgap": [
+        0.001
+    ],
+    "seed": [
+        1
+    ],
+    "run_directory": "/home/vdiazpa/quest_PCM/RH_benchmark/runs/R088"
+}

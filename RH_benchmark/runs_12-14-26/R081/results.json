@@ -1,0 +1,14 @@
+{
+    "run_id": "R081",
+    "rh_window_mode": "fixed",
+    "status": "completed",
+    "slurm_job_id": "1662702",
+    "results": {
+        "OFV": 6491223660.791421,
+        "build_time": 117.80311209708452,
+        "solve_time": 279.44358280394226,
+        "t_dispatch_build": 57.18872578069568,
+        "t_dispatch_solve": 123.66849394701421,
+        "gurobi_solve_time": 74.05930423736572
+    }
+}

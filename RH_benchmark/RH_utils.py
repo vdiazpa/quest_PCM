@@ -1,5 +1,6 @@
 #RH_utils.py
 
+# from src.egret.egret.models.unit_commitment import _solve_unit_commitment
 from copy import deepcopy
 from pyomo.environ import *
 import time 
@@ -35,6 +36,24 @@ def RH_windows_fixes(T, F, L):
         else:
             fixes.append((t, t + F_k - 1))
             t += F_k
+
+    return windows, fixes
+
+
+def RH_remaining_horizon_windows_fixes(T, F):
+    if T <= 0:
+        raise ValueError(f"Horizon length must be positive, got {T}.")
+    if F <= 0:
+        raise ValueError(f"Fix step must be positive, got {F}.")
+
+    windows = []
+    fixes = []
+    t = 1
+    while t <= T:
+        windows.append(list(range(t, T + 1)))
+        t_fix1 = min(t + F - 1, T)
+        fixes.append((t, t_fix1))
+        t = t_fix1 + 1
 
     return windows, fixes
 
@@ -158,7 +177,7 @@ def extract_init_state_and_fixed_from_model(model, t_roll_local, md_wind, fix_va
 
         # thermal UC vars
         if hasattr(model, "UnitOn"):
-            fixed_vars["UnitOn"] = {(g, t): int(round(value(model.UnitOn[g, tkey(t)])))for g in model.ThermalGenerators for t in times}
+            fixed_vars["UnitOn"] = {(g, t): int(round(value(model.UnitOn[g, tkey(t)]))) for g in model.ThermalGenerators for t in times}
         if hasattr(model, "UnitStart"):
             fixed_vars["UnitStart"] = {(g, t): int(round(value(model.UnitStart[g, tkey(t)])))for g in model.ThermalGenerators for t in times}
         if hasattr(model, "UnitStop"):
@@ -294,18 +313,33 @@ def relax_lookahead_binaries(model, n_fixed_local):
         print(f"  {name}: {n}")
 
 
-def run_RH(md_full, F, L, simulator, RH_opt_gap=0.01, solver_options = None, cache_ptdf=False, lazy_ptdf=False, relax_lookahead=False):
+def run_RH(md_full, F, L, simulator, RH_opt_gap=0.01, solver_options = None, cache_ptdf=False, lazy_ptdf=False, relax_lookahead=False, window_mode="fixed"):
+    non_gurobi_time = 0.0
+    non_gurobi_start = time.perf_counter()
 
     #========================================================================================== Initialization
 
     ptdf_cache = {} if cache_ptdf else None
 
     init_states    = None
-    windows, fixes = RH_windows_fixes(len(md_full.data['system']['time_keys']), F, L)
+    horizon = len(md_full.data['system']['time_keys'])
+    if window_mode == "fixed":
+        if L is None:
+            raise ValueError("fixed window mode requires a numeric lookahead length L.")
+        windows, fixes = RH_windows_fixes(horizon, F, L)
+    elif window_mode == "remaining_horizon":
+        windows, fixes = RH_remaining_horizon_windows_fixes(horizon, F)
+    else:
+        raise ValueError(f"Unknown RH window mode: {window_mode}")
+
+    relax_lookahead = relax_lookahead or window_mode == "remaining_horizon"
+
     fixed_sol      = {"UnitOn": {}, "UnitStart": {}, "UnitStop": {} ,"InputStorage": {}, "OutputStorage": {}, "RegulationOn": {}} 
 
     #for code profiling
     slice_time, build_time, rh_solve_time, t_dispatch_build, t_dispatch_solve = 0.0, 0.0, 0.0, 0.0, 0.0
+
+    gurobi_solve_times = 0.0 # accumulate gurobi returned solve time for every model. 
 
 
     for i, (window, fix_periods) in enumerate(zip(windows, fixes)):  #================== Main RH loop
@@ -355,10 +389,14 @@ def run_RH(md_full, F, L, simulator, RH_opt_gap=0.01, solver_options = None, cac
         #model.write(f"RH_window_{i+1}_model.lp", io_options={"symbolic_solver_labels": True})
 
         #_____________________________________________/Solve
+        non_gurobi_time += time.perf_counter() - non_gurobi_start
         t_rh_solve     = time.perf_counter()
-        simulator.egret_uc_solver(
+        mod, res, _ = simulator.egret_uc_solver(
             model, solver='gurobi', mipgap=RH_opt_gap, timelimit=None, solver_tee=True, symbolic_solver_labels=False, solver_options = solver_options, solve_method_options=None, relaxed=False)
         rh_solve_time += time.perf_counter() - t_rh_solve
+
+        gurobi_solve_times += float(res.solver.wall_time or 0.0)
+        non_gurobi_start = time.perf_counter()
 
         t_roll_local = window.index(t_fix1) + 1  # local index of t_fix1 in the window (1..len(window))
         init_states, fixed_vars = extract_init_state_and_fixed_from_model(model, t_roll_local, md_window, fix_vars=True)
@@ -384,18 +422,24 @@ def run_RH(md_full, F, L, simulator, RH_opt_gap=0.01, solver_options = None, cac
 
     t_dispatch_build = time.perf_counter() - t0_dispatch_build
 
+    non_gurobi_time += time.perf_counter() - non_gurobi_start
     t_dispatch_solve0 = time.perf_counter()
-    simulator.egret_uc_solver(model, solver='gurobi', mipgap=RH_opt_gap, timelimit=None, solver_tee=False, symbolic_solver_labels=False, solver_options = None, solve_method_options=None, relaxed=False)
+    mod, res, _ = simulator.egret_uc_solver(model, solver='gurobi', mipgap=RH_opt_gap, timelimit=None, solver_tee=True, symbolic_solver_labels=False, solver_options = None, solve_method_options=None, relaxed=False)
 
     t_dispatch_solve = time.perf_counter() - t_dispatch_solve0
+
+    gurobi_solve_times += float(res.solver.wall_time or 0.0)
+    non_gurobi_start = time.perf_counter()
 
     print("RH Objective:", round(value(list(model.component_data_objects(Objective, active=True))[0]),2))
     print("RH Build Time (secs):", round(build_time,4))
     print("RH Solve Time (secs):", round(rh_solve_time,4))
+    print("Gurobi Solve Time (secs):", round(gurobi_solve_times,4))
     print("Dispatch Build Time (secs):", round(t_dispatch_build,4))
     print("Dispatch Solve Time (secs):", round(t_dispatch_solve,4))
     print(f"{bar}", "\nRH solution complete", f"\n{bar}")
+    non_gurobi_time += time.perf_counter() - non_gurobi_start
 
-    return model, None, fixed_sol, {"rh_build_time": build_time, "rh_solve_time": rh_solve_time, "t_dispatch_build": t_dispatch_build, "t_dispatch_solve": t_dispatch_solve, "rh_objective": value(list(model.component_data_objects(Objective, active=True))[0])}
+    return model, None, fixed_sol, {"rh_build_time": build_time, "rh_solve_time": rh_solve_time, "t_dispatch_build": t_dispatch_build, "t_dispatch_solve": t_dispatch_solve, "rh_objective": value(list(model.component_data_objects(Objective, active=True))[0]), "non_gurobi_time": non_gurobi_time}, gurobi_solve_times
 
 

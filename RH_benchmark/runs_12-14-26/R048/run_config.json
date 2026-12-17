@@ -1,0 +1,14 @@
+{
+    "run_id": "R048",
+    "system": "RTS_GMLC",
+    "simulation_start": "3/10/2020",
+    "horizon_length": 24,
+    "solve_method": "LAZY",
+    "mipgap": [
+        0.001
+    ],
+    "seed": [
+        3
+    ],
+    "run_directory": "/home/vdiazpa/quest_PCM/RH_benchmark/runs/R048"
+}

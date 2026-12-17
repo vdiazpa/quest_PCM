@@ -1,0 +1,4 @@
+Job started: 2026-11-24 17:11:33
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-11-24T17:11:35.432] error: *** JOB 1662781 ON kn4 CANCELLED AT 2026-11-24T17:11:35 DUE to SIGNAL Terminated ***
+[2026-11-24T17:11:35.433] error: *** STEP 1662781.0 ON kn4 CANCELLED AT 2026-11-24T17:11:35 DUE to SIGNAL Terminated ***

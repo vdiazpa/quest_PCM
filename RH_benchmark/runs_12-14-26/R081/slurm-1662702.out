@@ -1,0 +1,563 @@
+Job started: 2026-11-24 14:54:29
+Running experiment with run_id: R081
+Run configuration: run_id                    R081
+solve_method                RH
+system            duke_revised
+start_date           2/10/2023
+horizon_length              24
+F                          6.0
+L                         10.0
+relax_l                   True
+seed                         1
+mipgap                   0.001
+rh_window_mode           fixed
+Name: 80, dtype: object
+Completed reading csv files!
+DATA Warning: The first startup lag for thermal generator=PP_3251_2 (Lag = 1 hr does not equal the minimum down time 0.0 hr). Setting startup_fuel to [[0.0, 0.0]].
+DATA Warning: The first startup lag for thermal generator=PP_3265_1 (Lag = 1 hr does not equal the minimum down time 0.0 hr). Setting startup_fuel to [[0.0, 0.0]].
+DATA Warning: The first startup lag for thermal generator=PP_3265_2 (Lag = 1 hr does not equal the minimum down time 0.0 hr). Setting startup_fuel to [[0.0, 0.0]].
+DATA Warning: The first startup lag for thermal generator=PP_3265_3 (Lag = 1 hr does not equal the minimum down time 0.0 hr). Setting startup_fuel to [[0.0, 0.0]].
+DATA Warning: The first startup lag for thermal generator=PP_6014_1 (Lag = 1 hr does not equal the minimum down time 0.0 hr). Setting startup_fuel to [[0.0, 0.0]].
+DATA Warning: The first startup lag for thermal generator=PP_6014_2 (Lag = 1 hr does not equal the minimum down time 0.0 hr). Setting startup_fuel to [[0.0, 0.0]].
+DATA Warning: The first startup lag for thermal generator=PP_6015_1 (Lag = 1 hr does not equal the minimum down time 0.0 hr). Setting startup_fuel to [[0.0, 0.0]].
+DATA Warning: The first startup lag for thermal generator=PP_6036_1 (Lag = 1 hr does not equal the minimum down time 0.0 hr). Setting startup_fuel to [[0.0, 0.0]].
+DATA Warning: The first startup lag for thermal generator=PP_6036_2 (Lag = 1 hr does not equal the minimum down time 0.0 hr). Setting startup_fuel to [[0.0, 0.0]].
+DATA Warning: The first startup lag for thermal generator=PP_6038_1 (Lag = 1 hr does not equal the minimum down time 0.0 hr). Setting startup_fuel to [[0.0, 0.0]].
+DATA Warning: The first startup lag for thermal generator=PP_6038_2 (Lag = 1 hr does not equal the minimum down time 0.0 hr). Setting startup_fuel to [[0.0, 0.0]].
+DATA Warning: The first startup lag for thermal generator=PP_6127_1 (Lag = 1 hr does not equal the minimum down time 0.0 hr). Setting startup_fuel to [[0.0, 0.0]].
+EGRET-compatible input JSON files created!
+
+
+Window 1/3: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] | fix (1, 6)
+Relaxed lookahead binary components:
+  UnitOn: 2010
+  UnitStart: 2010
+  UnitStop: 2010
+  InputStorage: 180
+  OutputStorage: 180
+  BinStorage_reg: 180
+  BinStorage_SP: 180
+  BinStorage_NSP: 180
+  BinStorage_SUPP: 180
+  RegulationOn: 2010
+Read LP format model from file /tmp/tmpsfw0bz95.pyomo.lp
+Reading time = 32.66 seconds
+x1: 114297 rows, 87025 columns, 26439092 nonzeros
+Set parameter MIPGap to value 0.001
+Set parameter Seed to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 9.6 (Plow)")
+Gurobi Compute Server Worker version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 8.10 (Ootpa)")
+
+CPU model: AMD EPYC 72F3 8-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 8 threads
+
+Non-default parameters:
+MIPGap  0.001
+Seed  1
+
+Optimize a model with 114297 rows, 87025 columns and 26439092 nonzeros (Min)
+Model fingerprint: 0xfe48fe47
+Model has 28112 linear objective coefficients
+Variable types: 81769 continuous, 5256 integer (5256 binary)
+Coefficient statistics:
+  Matrix range     [9e-08, 9e+04]
+  Objective range  [1e+00, 1e+08]
+  Bounds range     [9e-08, 3e+01]
+  RHS range        [9e-08, 1e+03]
+
+Presolve removed 64097 rows and 33496 columns (presolve time = 5s)...
+Presolve removed 74024 rows and 34302 columns (presolve time = 10s)...
+Presolve removed 76320 rows and 38558 columns (presolve time = 15s)...
+Presolve removed 76650 rows and 38262 columns
+Presolve time: 15.33s
+Presolved: 37647 rows, 49258 columns, 740097 nonzeros
+Variable types: 46643 continuous, 2615 integer (2615 binary)
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Ordering time: 0.11s
+
+Barrier statistics:
+ AA' NZ     : 5.400e+05
+ Factor NZ  : 1.677e+06 (roughly 50 MB of memory)
+ Factor Ops : 3.879e+08 (less than 1 second per iteration)
+ Threads    : 5
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0  -3.19629199e+13 -2.02624807e+13  5.93e+03 5.80e-08  1.55e+10    17s
+   1  -1.10077968e+13 -2.13308872e+13  2.16e+03 4.46e+08  5.97e+09    17s
+   2  -2.75907793e+12 -2.12808960e+13  6.05e+02 1.73e+07  1.74e+09    17s
+   3  -1.77552088e+11 -1.25364621e+13  8.77e+01 1.02e+06  3.00e+08    17s
+   4   1.96392902e+10 -6.96581303e+12  2.79e+01 2.40e+05  1.10e+08    17s
+   5   5.45069102e+10 -4.18934483e+12  9.15e+00 7.07e+04  4.87e+07    17s
+   6   5.03435762e+10 -8.19006532e+11  1.00e+00 1.77e-06  7.90e+06    17s
+   7   2.72406497e+10 -3.14292140e+11  2.64e-01 1.40e-06  2.89e+06    17s
+   8   1.34072266e+10 -4.45413630e+10  5.53e-02 1.94e-06  4.83e+05    17s
+   9   8.46555716e+09  8.77381028e+08  1.40e-02 3.33e-06  6.36e+04    17s
+  10   6.65864164e+09  6.21954818e+09  1.02e-03 1.71e-06  3.65e+03    17s
+  11   6.51884983e+09  6.43055904e+09  1.53e-04 1.45e-06  7.21e+02    17s
+  12   6.49671740e+09  6.46857428e+09  2.87e-05 2.05e-06  2.27e+02    17s
+  13   6.49154257e+09  6.48551653e+09  3.03e-06 1.37e-06  4.82e+01    17s
+  14   6.49078404e+09  6.48935668e+09  1.77e-07 1.64e-06  1.13e+01    17s
+  15   6.49065066e+09  6.49012522e+09  3.86e-08 1.01e-06  4.17e+00    17s
+  16   6.49060462e+09  6.49035658e+09  2.10e-08 1.67e-06  1.97e+00    17s
+  17   6.49056658e+09  6.49045542e+09  9.23e-09 2.99e-06  8.83e-01    17s
+  18   6.49054160e+09  6.49050972e+09  4.22e-09 2.01e-06  2.53e-01    18s
+  19   6.49053333e+09  6.49051890e+09  1.75e-09 1.87e-06  1.15e-01    18s
+  20   6.49052951e+09  6.49052429e+09  6.61e-10 1.72e-06  4.15e-02    18s
+  21   6.49052848e+09  6.49052538e+09  3.74e-10 1.46e-06  2.46e-02    18s
+  22   6.49052759e+09  6.49052631e+09  3.57e-10 1.73e-06  1.01e-02    18s
+  23   6.49052718e+09  6.49052675e+09  1.59e-10 3.38e-06  3.48e-03    18s
+  24   6.49052704e+09  6.49052686e+09  7.81e-11 1.75e-06  1.44e-03    18s
+  25   6.49052699e+09  6.49052688e+09  4.74e-11 2.17e-06  8.66e-04    18s
+
+Barrier solved model in 25 iterations and 17.92 seconds (42.52 work units)
+Optimal objective 6.49052699e+09
+
+
+Root crossover log...
+
+   35929 DPushes remaining with DInf 3.2550740e-02                18s
+       0 DPushes remaining with DInf 0.0000000e+00                18s
+
+   25282 PPushes remaining with PInf 6.5185451e-05                18s
+Crossover changed status from Optimal to Time Limit
+Concurrent spin time: 0.24s (can be avoided by choosing Method=3)
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   25593    6.4905269e+09   0.000000e+00   0.000000e+00     18s
+
+Root relaxation: objective 6.490527e+09, 25593 iterations, 1.98 seconds (1.87 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    6.490527e+09 6.4905e+09  0.00%     -   18s
+
+Explored 1 nodes (25593 simplex iterations) in 18.45 seconds (42.82 work units)
+Thread count was 8 (of 16 available processors)
+
+Solution count 1: 6.49053e+09 
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 6.490526918849e+09, best bound 6.490526918849e+09, gap 0.0000%
+[RH state] QuESt/Egret storage detected: 18 units.
+[RH state] Extracting SocStorage at boundary t = 6
+[RH state] Carryover SoC Sto_CPLE_4h: 0.4750
+[RH state] Carryover SoC Sto_CPLE_6h: 0.4833
+[RH state] Carryover SoC Sto_CPLE_8h: 0.5000
+[RH state] Carryover SoC Sto_CPLW_4h: 0.5620
+[RH state] Carryover SoC Sto_CPLW_6h: 0.3206
+
+Window 2/3: [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22] | fix (7, 8)
+[RH state] Storage exists in md_window
+[RH state] Set Sto_CPLE_4h initial_state_of_charge = 0.4750
+[RH state] Set Sto_CPLE_6h initial_state_of_charge = 0.4833
+[RH state] Set Sto_CPLE_8h initial_state_of_charge = 0.5000
+[RH state] Set Sto_CPLW_4h initial_state_of_charge = 0.5620
+[RH state] Set Sto_CPLW_6h initial_state_of_charge = 0.3206
+[RH state] Set Sto_CPLW_8h initial_state_of_charge = 0.6000
+[RH state] Set Sto_DUK_4h initial_state_of_charge = 0.5000
+[RH state] Set Sto_DUK_6h initial_state_of_charge = 0.5000
+[RH state] Set Sto_DUK_8h initial_state_of_charge = 0.5000
+[RH state] Set Sto_solar_CPLE_4h initial_state_of_charge = 0.4750
+[RH state] Set Sto_solar_CPLE_6h initial_state_of_charge = 0.4833
+[RH state] Set Sto_solar_CPLE_8h initial_state_of_charge = 0.2500
+[RH state] Set Sto_solar_CPLW_4h initial_state_of_charge = 0.2794
+[RH state] Set Sto_solar_CPLW_6h initial_state_of_charge = 0.3215
+[RH state] Set Sto_solar_CPLW_8h initial_state_of_charge = 0.3699
+[RH state] Set Sto_solar_DUK_4h initial_state_of_charge = 0.5000
+[RH state] Set Sto_solar_DUK_6h initial_state_of_charge = 0.1667
+[RH state] Set Sto_solar_DUK_8h initial_state_of_charge = 0.5000
+Relaxed lookahead binary components:
+  UnitOn: 2814
+  UnitStart: 2814
+  UnitStop: 2814
+  InputStorage: 252
+  OutputStorage: 252
+  BinStorage_reg: 252
+  BinStorage_SP: 252
+  BinStorage_NSP: 252
+  BinStorage_SUPP: 252
+  RegulationOn: 2814
+Read LP format model from file /tmp/tmp6xf6eng4.pyomo.lp
+Reading time = 27.22 seconds
+x1: 114418 rows, 86645 columns, 26434982 nonzeros
+Set parameter MIPGap to value 0.001
+Set parameter Seed to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 9.6 (Plow)")
+Gurobi Compute Server Worker version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 8.10 (Ootpa)")
+
+CPU model: AMD EPYC 72F3 8-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 8 threads
+
+Non-default parameters:
+MIPGap  0.001
+Seed  1
+
+Optimize a model with 114418 rows, 86645 columns and 26434982 nonzeros (Min)
+Model fingerprint: 0x80d04307
+Model has 27733 linear objective coefficients
+Variable types: 84933 continuous, 1712 integer (1712 binary)
+Coefficient statistics:
+  Matrix range     [9e-08, 9e+04]
+  Objective range  [1e+00, 1e+08]
+  Bounds range     [9e-08, 3e+01]
+  RHS range        [9e-08, 1e+03]
+
+Presolve removed 64603 rows and 30991 columns (presolve time = 5s)...
+Presolve removed 76837 rows and 35416 columns (presolve time = 10s)...
+Presolve removed 78727 rows and 38446 columns (presolve time = 15s)...
+Presolve removed 79007 rows and 38175 columns
+Presolve time: 16.04s
+Presolved: 35411 rows, 48961 columns, 714536 nonzeros
+Variable types: 48620 continuous, 341 integer (341 binary)
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Ordering time: 0.11s
+
+Barrier statistics:
+ AA' NZ     : 4.977e+05
+ Factor NZ  : 1.760e+06 (roughly 50 MB of memory)
+ Factor Ops : 5.239e+08 (less than 1 second per iteration)
+ Threads    : 5
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0  -3.84753093e+13 -1.84370629e+13  7.12e+03 5.07e+02  1.82e+10    17s
+   1  -1.74237719e+13 -2.13924683e+13  3.31e+03 1.52e+08  8.55e+09    17s
+   2  -7.16482769e+11 -1.89678386e+13  2.13e+02 1.96e-05  6.80e+08    18s
+   3   2.70350792e+10 -8.86846491e+12  3.84e+01 7.39e-06  1.52e+08    18s
+   4   6.75745721e+10 -3.99705559e+12  1.08e+01 2.03e-06  5.06e+07    18s
+   5   4.82337218e+10 -1.85585062e+12  2.47e+00 1.13e-06  1.84e+07    18s
+   6   2.79119178e+10 -4.25711953e+11  4.80e-01 9.54e-07  4.04e+06    18s
+   7   5.17335935e+09 -4.41230128e+10  1.44e-02 9.54e-07  4.06e+05    18s
+   8   3.79066763e+08 -4.52004663e+09  6.77e-04 1.43e-06  4.00e+04    18s
+   9   6.69055112e+07 -6.32486753e+08  1.06e-04 9.54e-07  5.70e+03    18s
+  10   1.05254597e+07 -7.66506493e+07  1.18e-05 9.49e-07  7.10e+02    18s
+
+Barrier performed 10 iterations in 17.86 seconds (42.85 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+Concurrent spin time: 0.13s (can be avoided by choosing Method=3)
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   15231    1.2563267e+06   0.000000e+00   0.000000e+00     18s
+
+Root relaxation: objective 1.256327e+06, 15231 iterations, 1.08 seconds (1.05 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1256326.66    0    2          - 1256326.66      -     -   17s
+H    0     0                    1256333.9877 1256326.66  0.00%     -   18s
+
+Explored 1 nodes (15231 simplex iterations) in 18.29 seconds (43.05 work units)
+Thread count was 8 (of 16 available processors)
+
+Solution count 1: 1.25633e+06 
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 1.256333987660e+06, best bound 1.256326656036e+06, gap 0.0006%
+[RH state] QuESt/Egret storage detected: 18 units.
+[RH state] Extracting SocStorage at boundary t = 2
+[RH state] Carryover SoC Sto_CPLE_4h: 0.4750
+[RH state] Carryover SoC Sto_CPLE_6h: 0.4833
+[RH state] Carryover SoC Sto_CPLE_8h: 0.5000
+[RH state] Carryover SoC Sto_CPLW_4h: 0.5496
+[RH state] Carryover SoC Sto_CPLW_6h: 0.3206
+
+Window 3/3: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24] | fix (9, 24)
+[RH state] Storage exists in md_window
+[RH state] Set Sto_CPLE_4h initial_state_of_charge = 0.4750
+[RH state] Set Sto_CPLE_6h initial_state_of_charge = 0.4833
+[RH state] Set Sto_CPLE_8h initial_state_of_charge = 0.5000
+[RH state] Set Sto_CPLW_4h initial_state_of_charge = 0.5496
+[RH state] Set Sto_CPLW_6h initial_state_of_charge = 0.3206
+[RH state] Set Sto_CPLW_8h initial_state_of_charge = 0.5800
+[RH state] Set Sto_DUK_4h initial_state_of_charge = 0.5000
+[RH state] Set Sto_DUK_6h initial_state_of_charge = 0.5000
+[RH state] Set Sto_DUK_8h initial_state_of_charge = 0.5000
+[RH state] Set Sto_solar_CPLE_4h initial_state_of_charge = 0.4750
+[RH state] Set Sto_solar_CPLE_6h initial_state_of_charge = 0.4833
+[RH state] Set Sto_solar_CPLE_8h initial_state_of_charge = 0.2500
+[RH state] Set Sto_solar_CPLW_4h initial_state_of_charge = 0.3176
+[RH state] Set Sto_solar_CPLW_6h initial_state_of_charge = 0.3470
+[RH state] Set Sto_solar_CPLW_8h initial_state_of_charge = 0.3699
+[RH state] Set Sto_solar_DUK_4h initial_state_of_charge = 0.5000
+[RH state] Set Sto_solar_DUK_6h initial_state_of_charge = 0.1667
+[RH state] Set Sto_solar_DUK_8h initial_state_of_charge = 0.5000
+no lookahead in this window, no binaries relaxed
+Read LP format model from file /tmp/tmp1mxs503b.pyomo.lp
+Reading time = 27.02 seconds
+x1: 114410 rows, 86585 columns, 26434258 nonzeros
+Set parameter MIPGap to value 0.001
+Set parameter Seed to value 1
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 9.6 (Plow)")
+Gurobi Compute Server Worker version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 8.10 (Ootpa)")
+
+CPU model: AMD EPYC 72F3 8-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 8 threads
+
+Non-default parameters:
+MIPGap  0.001
+Seed  1
+
+Optimize a model with 114410 rows, 86585 columns and 26434258 nonzeros (Min)
+Model fingerprint: 0x68efa55d
+Model has 27673 linear objective coefficients
+Variable types: 72969 continuous, 13616 integer (13616 binary)
+Coefficient statistics:
+  Matrix range     [9e-08, 9e+04]
+  Objective range  [1e+00, 1e+08]
+  Bounds range     [9e-08, 3e+01]
+  RHS range        [9e-08, 1e+03]
+
+Presolve removed 67687 rows and 34803 columns (presolve time = 5s)...
+Presolve removed 67789 rows and 34940 columns (presolve time = 10s)...
+Presolve removed 77773 rows and 36455 columns (presolve time = 15s)...
+Presolve removed 80511 rows and 42304 columns
+Presolve time: 16.75s
+Presolved: 33899 rows, 44739 columns, 706598 nonzeros
+Variable types: 37722 continuous, 7017 integer (7017 binary)
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Ordering time: 0.10s
+
+Barrier statistics:
+ AA' NZ     : 4.920e+05
+ Factor NZ  : 1.548e+06 (roughly 44 MB of memory)
+ Factor Ops : 4.012e+08 (less than 1 second per iteration)
+ Threads    : 5
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0  -2.52816801e+13 -1.59426548e+13  4.64e+03 4.85e+02  1.25e+10    19s
+   1  -1.05573697e+13 -1.73344926e+13  2.02e+03 2.21e+08  5.38e+09    19s
+   2  -2.52933904e+12 -1.49853974e+13  5.45e+02 2.16e+06  1.51e+09    19s
+   3  -1.03719980e+11 -9.01235197e+12  6.03e+01 4.29e-06  2.17e+08    19s
+   4   7.66904087e+10 -3.67484024e+12  6.37e+00 2.15e-06  4.39e+07    19s
+   5   5.35234916e+10 -7.90289753e+11  1.78e+00 1.43e-06  9.11e+06    19s
+   6   1.78919351e+10 -2.11097141e+11  1.92e-01 1.67e-06  2.10e+06    19s
+   7   4.74732189e+09 -3.92686328e+10  3.45e-02 7.15e-07  3.92e+05    19s
+   8   3.55120054e+08 -2.62741724e+09  1.92e-03 1.51e-06  2.61e+04    19s
+   9   2.44036090e+07 -1.39847748e+08  7.93e-05 9.54e-07  1.43e+03    19s
+  10   3.57492303e+06 -2.27983673e+07  1.66e-06 1.21e-06  2.28e+02    19s
+  11   2.57079801e+06 -9.57642868e+06  1.76e-07 1.76e-06  1.05e+02    19s
+
+Barrier performed 11 iterations in 19.18 seconds (44.25 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+Concurrent spin time: 0.29s (can be avoided by choosing Method=3)
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   14004    1.2839390e+06   0.000000e+00   0.000000e+00     19s
+
+Root relaxation: objective 1.283939e+06, 14004 iterations, 1.22 seconds (1.07 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1283939.05    0   34          - 1283939.05      -     -   19s
+H    0     0                    1284011.8120 1283939.05  0.01%     -   19s
+
+Explored 1 nodes (14016 simplex iterations) in 19.75 seconds (44.47 work units)
+Thread count was 8 (of 16 available processors)
+
+Solution count 1: 1.28401e+06 
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 1.284011812026e+06, best bound 1.283939049072e+06, gap 0.0057%
+[RH state] QuESt/Egret storage detected: 18 units.
+[RH state] Extracting SocStorage at boundary t = 16
+[RH state] Carryover SoC Sto_CPLE_4h: 0.5000
+[RH state] Carryover SoC Sto_CPLE_6h: 0.5000
+[RH state] Carryover SoC Sto_CPLE_8h: 0.5000
+[RH state] Carryover SoC Sto_CPLW_4h: 0.5000
+[RH state] Carryover SoC Sto_CPLW_6h: 0.5000
+
+################################################################ 
+Solving fixed-commitment dispatch... 
+################################################################
+Fixing stitched solution to model...
+Read LP format model from file /tmp/tmp3zq_xo77.pyomo.lp
+Reading time = 40.15 seconds
+x1: 170745 rows, 111201 columns, 39538329 nonzeros
+Set parameter MIPGap to value 0.001
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 9.6 (Plow)")
+Gurobi Compute Server Worker version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 8.10 (Ootpa)")
+
+CPU model: AMD EPYC 72F3 8-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 8 threads
+
+Non-default parameters:
+MIPGap  0.001
+
+Optimize a model with 170745 rows, 111201 columns and 39538329 nonzeros (Min)
+Model fingerprint: 0xdce6e71f
+Model has 37593 linear objective coefficients
+Variable types: 109473 continuous, 1728 integer (1728 binary)
+Coefficient statistics:
+  Matrix range     [9e-08, 5e+02]
+  Objective range  [1e+00, 1e+08]
+  Bounds range     [9e-08, 3e+01]
+  RHS range        [9e-08, 9e+04]
+
+Presolve removed 145885 rows and 61075 columns (presolve time = 5s)...
+Presolve removed 150517 rows and 63882 columns
+Presolve time: 6.31s
+Presolved: 20228 rows, 49118 columns, 3761203 nonzeros
+Variable types: 49118 continuous, 0 integer (0 binary)
+Performing another presolve...
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Ordering time: 0.05s
+
+Barrier statistics:
+ AA' NZ     : 1.532e+06
+ Factor NZ  : 2.154e+06 (roughly 40 MB of memory)
+ Factor Ops : 4.779e+08 (less than 1 second per iteration)
+ Threads    : 6
+
+Barrier performed 0 iterations in 17.17 seconds (32.37 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+Concurrent spin time: 0.08s
+
+Solved with dual simplex
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    5679    6.4912237e+09   0.000000e+00   0.000000e+00     17s
+
+Root relaxation: objective 6.491224e+09, 5679 iterations, 1.52 seconds (1.83 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    6.491224e+09 6.4912e+09  0.00%     -   17s
+
+Explored 1 nodes (5679 simplex iterations) in 17.45 seconds (32.38 work units)
+Thread count was 8 (of 16 available processors)
+
+Solution count 1: 6.49122e+09 
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 6.491223660791e+09, best bound 6.491223660791e+09, gap 0.0000%
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+/home/vdiazpa/quest_PCM/pcm/result_manager/result_utils.py:109: UserWarning:
+
+No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+
+RH Objective: 6491223660.79
+RH Build Time (secs): 117.8031
+RH Solve Time (secs): 279.4436
+Gurobi Solve Time (secs): 74.0593
+Dispatch Build Time (secs): 57.1887
+Dispatch Solve Time (secs): 123.6685
+################################################################ 
+RH solution complete 
+################################################################
+Solve times according to Gurobi: 74.05930423736572
+Fixed solution saved to: /home/vdiazpa/quest_PCM/RH_benchmark/runs/R081/outputs/RH_solution.csv
+Excel summary file saved to: /home/vdiazpa/quest_PCM/RH_benchmark/runs/R081/outputs/market_results_RH/PCM_duke_revised_2026-11-24_15-04/simulation_summary.xlsx
+Results saved to: /home/vdiazpa/quest_PCM/RH_benchmark/runs/R081/outputs/market_results_RH/PCM_duke_revised_2026-11-24_15-04
+
+Compute Server communication statistics:
+  Sent: 420.264 MB in 122 msgs and 22.95s (18.31 MB/s)
+  Received: 1.523 MB in 195 msgs and 75.66s (0.02 MB/s)
+
+Job finished: 2026-11-24 15:05:50
+SUCCESS: Run R081 completed (Job 1662702).

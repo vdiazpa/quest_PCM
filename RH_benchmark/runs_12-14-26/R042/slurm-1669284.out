@@ -1,0 +1,779 @@
+Job started: 2026-12-01 08:47:48
+Running experiment with run_id: R042
+Run configuration: run_id                 R042
+solve_method             RH
+system             RTS_GMLC
+start_date        3/10/2020
+horizon_length           24
+F                       8.0
+L                      12.0
+relax_l                True
+seed                      3
+mipgap                0.001
+rh_window_mode        fixed
+Name: 41, dtype: object
+Completed reading csv files!
+DATA Warning: The first startup lag for thermal generator=101_STEAM_3 (Lag = 3 hr does not equal the minimum down time 4.0 hr). Setting startup_fuel to [[4.0, 5284.8]].
+DATA Warning: The first startup lag for thermal generator=101_STEAM_4 (Lag = 3 hr does not equal the minimum down time 4.0 hr). Setting startup_fuel to [[4.0, 5284.8]].
+DATA Warning: The first startup lag for thermal generator=102_STEAM_3 (Lag = 3 hr does not equal the minimum down time 4.0 hr). Setting startup_fuel to [[4.0, 5284.8]].
+DATA Warning: The first startup lag for thermal generator=102_STEAM_4 (Lag = 3 hr does not equal the minimum down time 4.0 hr). Setting startup_fuel to [[4.0, 5284.8]].
+DATA Warning: The first startup lag for thermal generator=107_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=113_CT_1 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=113_CT_2 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=113_CT_3 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=113_CT_4 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=115_STEAM_3 (Lag = 3 hr does not equal the minimum down time 8.0 hr). Setting startup_fuel to [[8.0, 10778.1]].
+DATA Warning: The first startup lag for thermal generator=116_STEAM_1 (Lag = 3 hr does not equal the minimum down time 8.0 hr). Setting startup_fuel to [[8.0, 10778.1]].
+DATA Warning: The first startup lag for thermal generator=118_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=123_STEAM_2 (Lag = 3 hr does not equal the minimum down time 8.0 hr). Setting startup_fuel to [[8.0, 10778.1]].
+DATA Warning: The first startup lag for thermal generator=123_STEAM_3 (Lag = 8 hr does not equal the minimum down time 48.0 hr). Setting startup_fuel to [[48.0, 17384.1]].
+DATA Warning: The first startup lag for thermal generator=123_CT_1 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=123_CT_4 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=123_CT_5 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=201_STEAM_3 (Lag = 3 hr does not equal the minimum down time 4.0 hr). Setting startup_fuel to [[4.0, 5284.8]].
+DATA Warning: The first startup lag for thermal generator=202_STEAM_3 (Lag = 3 hr does not equal the minimum down time 4.0 hr). Setting startup_fuel to [[4.0, 5284.8]].
+DATA Warning: The first startup lag for thermal generator=202_STEAM_4 (Lag = 3 hr does not equal the minimum down time 4.0 hr). Setting startup_fuel to [[4.0, 5284.8]].
+DATA Warning: The first startup lag for thermal generator=207_CT_1 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=207_CT_2 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=213_CC_3 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=213_CT_1 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=213_CT_2 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=215_CT_4 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=215_CT_5 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=216_STEAM_1 (Lag = 3 hr does not equal the minimum down time 8.0 hr). Setting startup_fuel to [[8.0, 10778.1]].
+DATA Warning: The first startup lag for thermal generator=218_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=221_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=223_STEAM_1 (Lag = 3 hr does not equal the minimum down time 8.0 hr). Setting startup_fuel to [[8.0, 10778.1]].
+DATA Warning: The first startup lag for thermal generator=223_STEAM_2 (Lag = 3 hr does not equal the minimum down time 8.0 hr). Setting startup_fuel to [[8.0, 10778.1]].
+DATA Warning: The first startup lag for thermal generator=223_STEAM_3 (Lag = 8 hr does not equal the minimum down time 48.0 hr). Setting startup_fuel to [[48.0, 17384.1]].
+DATA Warning: The first startup lag for thermal generator=223_CT_4 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=223_CT_5 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=223_CT_6 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=301_CT_3 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=301_CT_4 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=302_CT_3 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=302_CT_4 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=307_CT_1 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=307_CT_2 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=313_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=315_CT_6 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=315_CT_7 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=315_CT_8 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=316_STEAM_1 (Lag = 3 hr does not equal the minimum down time 8.0 hr). Setting startup_fuel to [[8.0, 10778.1]].
+DATA Warning: The first startup lag for thermal generator=318_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=321_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=322_CT_5 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=322_CT_6 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=323_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=323_CC_2 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=121_NUCLEAR_1 (Lag = 9999 hr does not equal the minimum down time 48.0 hr). Setting startup_fuel to [[48.0, 78978.0]].
+EGRET-compatible input JSON files created!
+
+
+Window 1/2: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] | fix (1, 4)
+Relaxed lookahead binary components:
+  UnitOn: 1168
+  UnitStart: 1168
+  UnitStop: 1168
+  StartupIndicator: 924
+  InputStorage: 16
+  OutputStorage: 16
+  RegulationOn: 1152
+Read LP format model from file /tmp/tmp_9__huht.pyomo.lp
+Reading time = 0.90 seconds
+x1: 36601 rows, 31038 columns, 468327 nonzeros
+Set parameter MIPGap to value 0.001
+Set parameter Seed to value 3
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 9.6 (Plow)")
+Gurobi Compute Server Worker version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 8.10 (Ootpa)")
+
+CPU model: AMD EPYC 72F3 8-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 8 threads
+
+Non-default parameters:
+MIPGap  0.001
+Seed  3
+
+Optimize a model with 36601 rows, 31038 columns and 468327 nonzeros (Min)
+Model fingerprint: 0x60a77bf7
+Model has 8072 linear objective coefficients
+Variable types: 29845 continuous, 1193 integer (1193 binary)
+Coefficient statistics:
+  Matrix range     [8e-07, 6e+04]
+  Objective range  [1e+00, 1e+08]
+  Bounds range     [1e-03, 9e+00]
+  RHS range        [1e-01, 5e+01]
+
+Presolve removed 13231 rows and 9000 columns
+Presolve time: 0.80s
+Presolved: 23370 rows, 22038 columns, 197660 nonzeros
+Variable types: 21523 continuous, 515 integer (515 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.46s (can be avoided by choosing Method=3)
+
+Solved with dual simplex
+
+Use crossover to convert LP symmetric solution to basic solution...
+Crossover time: 0.04 seconds (0.04 work units)
+
+Root relaxation: objective 1.027363e+06, 15268 iterations, 1.67 seconds (1.58 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1027363.20    0   18          - 1027363.20      -     -    2s
+H    0     0                    1052494.5940 1027363.20  2.39%     -    2s
+H    0     0                    1049965.2551 1027363.20  2.15%     -    3s
+H    0     0                    1043652.9802 1027363.20  1.56%     -    3s
+H    0     0                    1030997.2939 1027363.20  0.35%     -    3s
+H    0     0                    1030382.9277 1027363.20  0.29%     -    3s
+     0     0 1029427.57    0   24 1030382.93 1029427.57  0.09%     -    3s
+
+Cutting planes:
+  Gomory: 4
+  Cover: 4
+  MIR: 14
+  Flow cover: 30
+
+Explored 1 nodes (16237 simplex iterations) in 3.76 seconds (4.11 work units)
+Thread count was 8 (of 16 available processors)
+
+Solution count 5: 1.03038e+06 1.031e+06 1.04365e+06 ... 1.05249e+06
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 1.030382927650e+06, best bound 1.029427573178e+06, gap 0.0927%
+[RH state] QuESt/Egret storage detected: 1 units.
+[RH state] Extracting SocStorage at boundary t = 4
+[RH state] Carryover SoC GESS_0: 0.8000
+
+Window 2/2: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24] | fix (5, 24)
+[RH state] Storage exists in md_window
+[RH state] Set GESS_0 initial_state_of_charge = 0.8000
+no lookahead in this window, no binaries relaxed
+Read LP format model from file /tmp/tmpf7l6ri7p.pyomo.lp
+Reading time = 0.89 seconds
+x1: 36592 rows, 31032 columns, 468231 nonzeros
+Set parameter MIPGap to value 0.001
+Set parameter Seed to value 3
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 9.6 (Plow)")
+Gurobi Compute Server Worker version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 8.10 (Ootpa)")
+
+CPU model: AMD EPYC 72F3 8-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 8 threads
+
+Non-default parameters:
+MIPGap  0.001
+Seed  3
+
+Optimize a model with 36592 rows, 31032 columns and 468231 nonzeros (Min)
+Model fingerprint: 0x2d0b90b0
+Model has 8066 linear objective coefficients
+Variable types: 24233 continuous, 6799 integer (6799 binary)
+Coefficient statistics:
+  Matrix range     [8e-07, 6e+04]
+  Objective range  [1e+00, 1e+08]
+  Bounds range     [1e-03, 9e+00]
+  RHS range        [1e-01, 5e+01]
+
+Found heuristic solution: objective 6.934058e+10
+Presolve removed 13452 rows and 9284 columns
+Presolve time: 1.11s
+Presolved: 23140 rows, 21748 columns, 196979 nonzeros
+Found heuristic solution: objective 6.783130e+10
+Variable types: 17191 continuous, 4557 integer (4557 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.00s
+
+Solved with dual simplex
+
+Use crossover to convert LP symmetric solution to basic solution...
+Crossover time: 0.05 seconds (0.04 work units)
+
+Root relaxation: objective 1.006182e+06, 13406 iterations, 1.39 seconds (1.34 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1006181.94    0  205 6.7831e+10 1006181.94   100%     -    2s
+H    0     0                    1130646.2801 1006181.94  11.0%     -    2s
+     0     0 1010898.19    0  295 1130646.28 1010898.19  10.6%     -    3s
+H    0     0                    1124465.1431 1010928.63  10.1%     -    3s
+H    0     0                    1107384.1287 1011066.89  8.70%     -    3s
+     0     0 1011066.89    0  276 1107384.13 1011066.89  8.70%     -    3s
+     0     0 1011075.35    0  277 1107384.13 1011075.35  8.70%     -    4s
+     0     0 1014432.38    0  325 1107384.13 1014432.38  8.39%     -    4s
+     0     0 1014432.38    0  350 1107384.13 1014432.38  8.39%     -    4s
+     0     0 1015012.14    0  377 1107384.13 1015012.14  8.34%     -    5s
+     0     0 1015012.14    0  396 1107384.13 1015012.14  8.34%     -    5s
+     0     0 1015057.49    0  396 1107384.13 1015057.49  8.34%     -    5s
+     0     0 1017234.26    0  465 1107384.13 1017234.26  8.14%     -    6s
+     0     0 1017267.34    0  430 1107384.13 1017267.34  8.14%     -    6s
+     0     0 1017543.09    0  446 1107384.13 1017543.09  8.11%     -    7s
+     0     0 1017598.72    0  455 1107384.13 1017598.72  8.11%     -    7s
+     0     0 1017598.72    0  467 1107384.13 1017598.72  8.11%     -    7s
+H    0     0                    1103553.1160 1018717.18  7.69%     -    8s
+     0     0 1018717.18    0  488 1103553.12 1018717.18  7.69%     -    8s
+H    0     0                    1100283.4944 1018770.69  7.41%     -    8s
+H    0     0                    1100283.4940 1018770.69  7.41%     -    8s
+     0     0 1018770.69    0  505 1100283.49 1018770.69  7.41%     -    8s
+     0     0 1018770.69    0  531 1100283.49 1018770.69  7.41%     -    8s
+     0     0 1018770.69    0  538 1100283.49 1018770.69  7.41%     -    8s
+     0     0 1018770.69    0  554 1100283.49 1018770.69  7.41%     -    9s
+     0     0 1018770.69    0  571 1100283.49 1018770.69  7.41%     -    9s
+     0     0 1018770.69    0  571 1100283.49 1018770.69  7.41%     -    9s
+H    0     0                    1098950.0093 1018878.68  7.29%     -    9s
+H    0     0                    1098510.3712 1019149.32  7.22%     -    9s
+     0     0 1019149.32    0  553 1098510.37 1019149.32  7.22%     -    9s
+     0     0 1019151.42    0  553 1098510.37 1019151.42  7.22%     -    9s
+     0     0 1019151.42    0  548 1098510.37 1019151.42  7.22%     -   10s
+     0     2 1019151.42    0  548 1098510.37 1019151.42  7.22%     -   10s
+H   54    63                    1096452.0134 1019287.15  7.04%   566   13s
+H   64    72                    1093868.7230 1019287.15  6.82%   543   13s
+H   66    72                    1089977.8375 1019287.15  6.49%   531   13s
+    92   103 1025442.65    8  328 1089977.84 1019287.15  6.49%   489   15s
+H  107   114                    1087597.6541 1019287.15  6.28%   491   15s
+H  152   172                    1086188.7963 1019287.15  6.16%   402   16s
+H  156   172                    1084928.8189 1019287.15  6.05%   400   16s
+H  223   237                    1080404.4089 1019287.15  5.66%   336   17s
+H  226   237                    1077079.2501 1019287.15  5.37%   334   17s
+H  233   237                    1075641.5411 1019287.15  5.24%   330   17s
+H  306   323                    1055116.2385 1019287.15  3.40%   309   18s
+H  322   360                    1053996.7969 1019287.15  3.29%   304   19s
+   441   485 1033121.79   41  155 1053996.80 1019287.15  3.29%   263   20s
+  1063  1067 1042192.17  108   58 1053996.80 1019554.28  3.27%   173   25s
+H 1397  1366                    1053154.4610 1020757.41  3.08%   171   28s
+H 1419  1366                    1053152.4373 1020757.41  3.08%   171   28s
+H 1424  1363                    1052994.7592 1020757.41  3.06%   171   28s
+H 1440  1363                    1052992.7356 1020757.41  3.06%   172   28s
+  1582  1476 1036034.26   32  548 1052992.74 1020757.41  3.06%   173   38s
+  1584  1477 1043955.56  104  187 1052992.74 1020757.41  3.06%   173   42s
+  1586  1479 1042811.34   37  473 1052992.74 1020757.41  3.06%   172   45s
+  1593  1483 1033876.16    8  637 1052992.74 1020757.41  3.06%   172   50s
+H 1597  1411                    1052992.7352 1020757.41  3.06%   171   53s
+  1600  1413 1029204.46   24  615 1052992.74 1020757.41  3.06%   171   55s
+H 1601  1343                    1052992.7349 1020757.41  3.06%   171   55s
+H 1605  1277                    1051258.8708 1020757.41  2.90%   170   58s
+H 1605  1213                    1051166.3309 1020757.41  2.89%   170   58s
+  1609  1216 1047832.93   71  687 1051166.33 1020757.41  2.89%   170   60s
+H 1612  1157                    1050719.4499 1020757.41  2.85%   170   62s
+H 1614  1099                    1050314.8990 1020757.41  2.81%   169   62s
+H 1614  1044                    1050246.8759 1020757.41  2.81%   169   62s
+H 1615   992                    1050188.6363 1020757.41  2.80%   169   63s
+H 1615   942                    1050079.5832 1020757.41  2.79%   169   63s
+  1617   943 1030359.74    9  744 1050079.58 1020757.41  2.79%   169   65s
+H 1617   895                    1049157.3327 1020757.41  2.71%   169   66s
+  1623   899 1027106.18   16  683 1049157.33 1020957.11  2.69%   168   71s
+  1628   903 1043564.97   77  611 1049157.33 1025238.82  2.28%   168   75s
+  1630   904 1049157.33   98  758 1049157.33 1025308.61  2.27%   168   81s
+  1632   908 1025308.61   15  708 1049157.33 1025308.61  2.27%   198   85s
+  1646   924 1025308.61   18  487 1049157.33 1025308.61  2.27%   207   90s
+  1689   951 1026514.47   22  436 1049157.33 1025308.61  2.27%   225   95s
+H 1691   905                    1049133.6731 1025308.61  2.27%   227   95s
+H 1732   867                    1049133.6699 1025308.61  2.27%   230   97s
+  1751   888 1028224.10   26  434 1049133.67 1025308.61  2.27%   234  100s
+  1845   921 1030172.80   31  491 1049133.67 1025308.61  2.27%   242  105s
+H 1853   891                    1046158.3362 1025308.61  1.99%   243  105s
+  1992   920 1029791.01   39  374 1046158.34 1025308.61  1.99%   243  111s
+  2138   970 1030339.56   44  353 1046158.34 1028731.68  1.67%   242  115s
+H 2210   917                    1045557.1727 1028731.68  1.61%   239  116s
+  2350  1011 1031768.08   49  355 1045557.17 1028731.68  1.61%   236  120s
+H 2656  1077                    1045402.5197 1028742.14  1.59%   228  124s
+H 2701  1027                    1045378.5879 1028742.14  1.59%   228  124s
+  2740  1117 1035065.11   71   63 1045378.59 1028742.14  1.59%   226  125s
+H 3114   956                    1041687.7242 1029399.53  1.18%   216  129s
+  3136  1050 1039072.97   99   37 1041687.72 1029399.53  1.18%   216  131s
+  3528  1058     cutoff   41      1041687.72 1029654.92  1.16%   209  135s
+H 3606  1130                    1041687.7230 1029695.39  1.15%   211  137s
+  3862  1201 1031858.90   34  352 1041687.72 1030006.30  1.12%   207  140s
+  4207  1391 1035339.02   33  401 1041687.72 1030461.76  1.08%   206  146s
+H 4210  1357                    1041330.4013 1030461.76  1.04%   206  146s
+  4459  1524 1037536.63   36  418 1041330.40 1030712.28  1.02%   207  151s
+  4688  1715 1036293.59   35  485 1041330.40 1030712.28  1.02%   204  155s
+  5084  1999 1037829.75   43  312 1041330.40 1031078.77  0.98%   201  160s
+H 5414  2062                    1041330.3960 1031102.61  0.98%   196  162s
+  5464  2144 1040354.27   45  375 1041330.40 1031102.61  0.98%   196  165s
+  5776  2314 1040573.07   27  363 1041330.40 1031102.61  0.98%   195  170s
+  6232  2711 1036516.19   36  272 1041330.40 1031433.16  0.95%   194  175s
+  6847  2964     cutoff   48      1041330.40 1031507.22  0.94%   189  181s
+  7047  3042 1034422.91   25  395 1041330.40 1031601.60  0.93%   189  185s
+  7529  3294     cutoff   81      1041330.40 1031834.60  0.91%   188  192s
+  7686  3446 1036207.79   51  216 1041330.40 1031898.40  0.91%   189  195s
+  8316  3847 1033214.51   32  544 1041330.40 1032078.40  0.89%   188  202s
+  8677  4005     cutoff   38      1041330.40 1032078.40  0.89%   187  207s
+  8965  4130 1038320.08   42  463 1041330.40 1032078.40  0.89%   187  211s
+  9312  4340 1034065.19   41  471 1041330.40 1032470.90  0.85%   187  215s
+ 10007  4553     cutoff   40      1041330.40 1032649.92  0.83%   188  223s
+ 10172  4794 1033930.03   40  381 1041330.40 1032654.24  0.83%   190  227s
+ 10628  5042 1040645.24   69  129 1041330.40 1032869.95  0.81%   189  232s
+ 11124  5094 1035419.60   57  224 1041330.40 1033001.95  0.80%   188  237s
+ 11298  5404 1034779.35   55  199 1041330.40 1033001.95  0.80%   189  242s
+ 11796  5521 1033904.05   44  212 1041330.40 1033097.89  0.79%   187  248s
+ 12029  5730 infeasible   25      1041330.40 1033097.89  0.79%   186  254s
+ 12534  5974 1034889.15   43  283 1041330.40 1033294.17  0.77%   186  260s
+ 12926  6327 1036457.16   60  187 1041330.40 1033312.09  0.77%   185  266s
+ 13575  6663 1035244.35   51  180 1041330.40 1033448.52  0.76%   184  272s
+ 14180  6957 1039465.54   37  292 1041330.40 1033547.60  0.75%   183  278s
+ 14755  7224 1040228.72   52  270 1041330.40 1033595.98  0.74%   182  286s
+ 15352  7474 1039169.88   66  123 1041330.40 1033669.83  0.74%   183  293s
+ 15984  7845     cutoff   53      1041330.40 1033813.26  0.72%   182  300s
+ 16751  8236 1040258.31   89   72 1041330.40 1033880.99  0.72%   180  307s
+ 17504  8616 1036627.96   27  537 1041330.40 1034022.28  0.70%   179  314s
+ 18192  9124 1037304.71   47  500 1041330.40 1034144.80  0.69%   179  321s
+ 19132  9177 1038222.12   34  511 1041330.40 1034206.36  0.68%   176  329s
+ 19197  9515 1039877.38   43  343 1041330.40 1034206.36  0.68%   176  336s
+ 19937 10088 1036536.57   47  511 1041330.40 1034265.76  0.68%   175  343s
+ 20861 10533 1038283.62  102   86 1041330.40 1034414.04  0.66%   172  351s
+ 21802 11084 1037524.47   56  291 1041330.40 1034499.64  0.66%   171  359s
+ 22770 11402     cutoff   78      1041330.40 1034568.20  0.65%   169  366s
+ 23491 11682     cutoff   66      1041330.40 1034623.99  0.64%   167  374s
+ 24211 12097 1039083.11   58  276 1041330.40 1034689.80  0.64%   167  381s
+ 25010 12299 1036286.05   27  332 1041330.40 1034828.02  0.62%   166  388s
+ 25480 12844 1036781.14   28  412 1041330.40 1034834.96  0.62%   166  396s
+ 26458 13559 infeasible   44      1041330.40 1034954.11  0.61%   165  405s
+ 27697 14006 1040317.95   55  273 1041330.40 1035029.73  0.61%   162  412s
+ 28623 14415 1040125.49   80  111 1041330.40 1035057.48  0.60%   161  419s
+ 29470 15001     cutoff   71      1041330.40 1035101.19  0.60%   160  515s
+ 30706 15409 1039620.51   62  324 1041330.40 1035180.77  0.59%   158  521s
+ 31474 15879     cutoff   80      1041330.40 1035219.62  0.59%   158  528s
+ 32392 16166 1041306.05   52  102 1041330.40 1035272.75  0.58%   156  534s
+ 32899 16495 1035892.36   56  285 1041330.40 1035309.03  0.58%   156  541s
+ 33556 16989 1037583.75   53  283 1041330.40 1035331.83  0.58%   155  548s
+ 34426 17451 1037774.46   54  136 1041330.40 1035399.20  0.57%   154  555s
+ 35377 17830 1038028.18   32  338 1041330.40 1035456.42  0.56%   153  561s
+ 36228 18303 1039087.35   51  220 1041330.40 1035529.62  0.56%   153  568s
+ 37134 18701     cutoff   77      1041330.40 1035557.63  0.55%   152  575s
+ 38024 19185     cutoff   69      1041330.40 1035620.68  0.55%   152  582s
+ 39037 19608 1040488.16   66  104 1041330.40 1035669.47  0.54%   150  589s
+ 39880 20032 infeasible   78      1041330.40 1035703.67  0.54%   150  595s
+ 40647 20387 1037846.92   55  334 1041330.40 1035737.52  0.54%   149  601s
+ 41414 20824     cutoff   54      1041330.40 1035785.04  0.53%   149  608s
+ 42281 21116 1041048.97   52  170 1041330.40 1035826.90  0.53%   149  614s
+ 42789 21489 1040523.29   57  212 1041330.40 1035846.42  0.53%   148  620s
+ 43609 21744 1039575.90   61  164 1041330.40 1035902.56  0.52%   148  627s
+ 44110 22259 infeasible   55      1041330.40 1035919.47  0.52%   148  636s
+ 45189 22670 1039046.29   63  347 1041330.40 1035965.25  0.52%   147  642s
+ 46011 23022 1039600.76   32  325 1041330.40 1035997.31  0.51%   147  650s
+ 46969 23317 1037355.20   65  161 1041330.40 1036039.16  0.51%   146  656s
+ 47799 23691 1040854.53   76   77 1041330.40 1036053.85  0.51%   146  663s
+ 48537 24066 1039043.60   60  193 1041330.40 1036077.56  0.50%   145  669s
+ 49327 24312     cutoff   56      1041330.40 1036121.37  0.50%   145  676s
+ 50020 24537 1038239.38   41  239 1041330.40 1036142.46  0.50%   145  682s
+ 50668 24867 1039991.31   78  248 1041330.40 1036157.68  0.50%   145  688s
+ 51448 25290 1038094.52   49  276 1041330.40 1036208.82  0.49%   145  696s
+ 52342 25702 1037338.15   28  291 1041330.40 1036238.27  0.49%   145  702s
+ 53187 25929 1038825.43   64  113 1041330.40 1036269.87  0.49%   144  709s
+ 53678 26265 1040877.89   52  160 1041330.40 1036282.11  0.48%   144  716s
+ 54441 26697 1040433.48   56  443 1041330.40 1036316.32  0.48%   144  723s
+ 55347 27122     cutoff   62      1041330.40 1036333.60  0.48%   144  730s
+ 56227 27509 1039406.30   81   82 1041330.40 1036369.08  0.48%   144  736s
+ 57041 27897     cutoff   70      1041330.40 1036387.91  0.47%   144  743s
+ 57820 28252     cutoff   65      1041330.40 1036412.87  0.47%   143  750s
+ 58725 28771 1038221.04   49  270 1041330.40 1036428.38  0.47%   143  759s
+ 59870 29047     cutoff   33      1041330.40 1036442.67  0.47%   143  766s
+ 60560 29373 1040390.19   69  251 1041330.40 1036466.45  0.47%   143  772s
+ 61315 29731 1040322.95   89   45 1041330.40 1036481.67  0.47%   142  779s
+ 62200 29930     cutoff   66      1041330.40 1036527.61  0.46%   142  785s
+ 62831 30378 1039746.41   28  406 1041330.40 1036541.38  0.46%   142  792s
+ 63727 30756 1040495.30   75   84 1041330.40 1036559.21  0.46%   141  799s
+ 64656 31067 1039982.86   54  175 1041330.40 1036575.75  0.46%   141  805s
+ 65364 31214 1040368.53   62  260 1041330.40 1036604.98  0.45%   141  811s
+ 65975 31539     cutoff   58      1041330.40 1036621.21  0.45%   141  818s
+ 66796 31714 1040711.20   29  423 1041330.40 1036638.50  0.45%   141  825s
+ 67301 31846     cutoff   95      1041330.40 1036658.30  0.45%   141  832s
+ 67726 32095     cutoff   78      1041330.40 1036666.36  0.45%   141  839s
+ 68609 32384 1041180.72   29  482 1041330.40 1036682.08  0.45%   141  846s
+ 69410 32576     cutoff   76      1041330.40 1036699.93  0.44%   141  853s
+ 70007 32946 1039603.48   60  198 1041330.40 1036710.94  0.44%   141  860s
+ 71009 33355 1039617.37   60  301 1041330.40 1036733.91  0.44%   140  868s
+ 71963 33661 1039779.68   33  380 1041330.40 1036761.94  0.44%   140  875s
+ 72718 34007 1038167.53   54  353 1041330.40 1036786.84  0.44%   140  882s
+ 73612 34388     cutoff   28      1041330.40 1036808.18  0.43%   140  890s
+ 74634 34803 1040051.90   28  370 1041330.40 1036832.02  0.43%   140  896s
+ 75499 35193 1041184.46   83   38 1041330.40 1036843.69  0.43%   140  903s
+ 76468 35501 1040230.65   80   59 1041330.40 1036864.77  0.43%   139  909s
+ 77298 35878 1039579.42   67   81 1041330.40 1036880.73  0.43%   139  914s
+ 78101 36108 1039218.13   35  425 1041330.40 1036905.05  0.42%   139  920s
+ 78837 36392 1038608.61   36  319 1041330.40 1036912.94  0.42%   139  926s
+ 79639 36801     cutoff   62      1041330.40 1036940.18  0.42%   139  932s
+ 80570 37012 1040870.71   89  187 1041330.40 1036967.26  0.42%   139  938s
+ 81332 37344 1039516.97   25  576 1041330.40 1036981.35  0.42%   139  944s
+ 82186 37628     cutoff   77      1041330.40 1037007.94  0.42%   138  950s
+ 82923 37963 1038453.70   24  494 1041330.40 1037033.03  0.41%   138  956s
+ 83686 38203 1038623.77   73  268 1041330.40 1037049.81  0.41%   138  962s
+ 84317 38441 1039708.48   61  198 1041330.40 1037063.20  0.41%   138  969s
+ 84928 38864 1040885.35   66   47 1041330.40 1037076.94  0.41%   138  975s
+ 85955 39095 1039178.68   52  317 1041330.40 1037095.13  0.41%   137  982s
+ 86559 39425 1040611.03   25  360 1041330.40 1037109.73  0.41%   137  988s
+ 87392 39634     cutoff   61      1041330.40 1037126.48  0.40%   137  994s
+ 88160 39902 1039430.84   74   74 1041330.40 1037139.87  0.40%   137 1003s
+ 89004 40246 1039596.24   33  279 1041330.40 1037169.82  0.40%   137 1011s
+ 90071 40507 1040017.19   30  442 1041330.40 1037183.90  0.40%   137 1018s
+ 90911 40812 1040913.57   63  151 1041330.40 1037204.83  0.40%   137 1024s
+ 91704 41132 1039927.47   67  165 1041330.40 1037221.48  0.39%   137 1030s
+ 92601 41478     cutoff   67      1041330.40 1037237.63  0.39%   136 1037s
+ 93478 41844 1038868.15   41  336 1041330.40 1037252.26  0.39%   136 1043s
+ 94349 42170 1040053.75   64  155 1041330.40 1037266.60  0.39%   136 1050s
+ 95227 42508     cutoff   93      1041330.40 1037278.52  0.39%   136 1056s
+ 96098 42747 1040259.36   36  382 1041330.40 1037294.54  0.39%   136 1063s
+ 96870 43126 1040233.43   92   76 1041330.40 1037309.10  0.39%   136 1070s
+ 97733 43557 1039307.16   80   76 1041330.40 1037324.22  0.38%   136 1076s
+ 98663 43825     cutoff   61      1041330.40 1037334.67  0.38%   135 1082s
+*98756 43695             124    1041267.4159 1037334.67  0.38%   135 1082s
+ 99436 43866 1040008.30   39  218 1041267.42 1037349.55  0.38%   135 1088s
+ 100049 44037 infeasible   65      1041267.42 1037360.15  0.38%   135 1095s
+H100050 43692                    1041185.9432 1037360.15  0.37%   135 1095s
+ 100623 43970 1040833.91   62  326 1041185.94 1037374.21  0.37%   135 1102s
+ 101463 44249 1039119.65   64  102 1041185.94 1037389.39  0.36%   135 1109s
+ 102302 44478 1039458.22   54  128 1041185.94 1037403.21  0.36%   135 1115s
+ 102952 44756 1040008.74   74   47 1041185.94 1037413.05  0.36%   135 1123s
+ 103867 45063 1039984.71   62  385 1041185.94 1037429.42  0.36%   135 1130s
+ 104799 45315 1040713.47   40  221 1041185.94 1037445.49  0.36%   135 1137s
+H105028 45315                    1041185.9426 1037445.49  0.36%   135 1137s
+ 105452 45597 1040012.13   39  125 1041185.94 1037465.28  0.36%   135 1143s
+ 106325 45912 1040148.62   78  153 1041185.94 1037475.84  0.36%   135 1150s
+ 107221 46173 1040320.13   51  387 1041185.94 1037494.25  0.35%   135 1156s
+ 108083 46416 1039389.00   72   89 1041185.94 1037515.63  0.35%   134 1162s
+ 108774 46640     cutoff   39      1041185.94 1037526.58  0.35%   134 1169s
+ 109646 46903     cutoff   32      1041185.94 1037546.75  0.35%   134 1176s
+ 110432 47061 1038820.57   38  310 1041185.94 1037559.78  0.35%   134 1183s
+ 110919 47285 1040049.83   66  262 1041185.94 1037564.68  0.35%   134 1189s
+ 111749 47455 1040264.85   61  269 1041185.94 1037582.85  0.35%   134 1196s
+ 112378 47843 1040728.26   39  200 1041185.94 1037594.92  0.34%   134 1204s
+ 113356 48142 1040779.95   39  151 1041185.94 1037610.29  0.34%   134 1210s
+ 114342 48472 1039430.40   85   41 1041185.94 1037623.58  0.34%   134 1217s
+ 115195 48641     cutoff   63      1041185.94 1037637.67  0.34%   134 1224s
+ 115933 48836     cutoff   53      1041185.94 1037655.57  0.34%   134 1231s
+ 116827 49008 1040613.06   65  136 1041185.94 1037668.96  0.34%   134 1238s
+ 117595 49168 1039275.39   69  101 1041185.94 1037677.38  0.34%   134 1246s
+ 118428 49415 1039744.67   58  162 1041185.94 1037698.08  0.33%   134 1254s
+ 119329 49638 1040006.57   52  223 1041185.94 1037712.60  0.33%   134 1261s
+ 120168 49922 1039927.53   28  532 1041185.94 1037728.32  0.33%   134 1268s
+ 121033 50184     cutoff   42      1041185.94 1037742.50  0.33%   134 1275s
+ 121946 50475 1040936.30   72  245 1041185.94 1037754.25  0.33%   134 1282s
+ 122773 50661 1040925.99   58  136 1041185.94 1037765.44  0.33%   134 1289s
+ 123644 50987 1040143.34   57  270 1041185.94 1037786.57  0.33%   134 1296s
+ 124584 51315 1039266.82   28  562 1041185.94 1037796.89  0.33%   134 1302s
+ 125449 51552 1040157.85   59  207 1041185.94 1037810.92  0.32%   134 1309s
+ 126292 51764 1039478.39   61  228 1041185.94 1037829.01  0.32%   134 1316s
+ 127165 51962     cutoff   62      1041185.94 1037840.55  0.32%   134 1322s
+ 127915 52168 1040627.37   54  257 1041185.94 1037851.69  0.32%   134 1329s
+ 128774 52321 infeasible   76      1041185.94 1037867.21  0.32%   134 1335s
+ 129536 52545 1039800.50   48  183 1041185.94 1037878.82  0.32%   134 1341s
+ 130338 52736     cutoff   72      1041185.94 1037894.69  0.32%   134 1347s
+ 131115 52930 1040064.99   50  435 1041185.94 1037907.56  0.31%   134 1354s
+ 131949 53153 1040448.62   61  159 1041185.94 1037914.51  0.31%   134 1361s
+ 132842 53394 1040661.48   89   29 1041185.94 1037929.46  0.31%   134 1369s
+ 133849 53580 1039881.88   33  356 1041185.94 1037944.02  0.31%   134 1375s
+ 134640 53804     cutoff   75      1041185.94 1037958.08  0.31%   134 1381s
+ 135476 54036 1039907.16   70   49 1041185.94 1037970.30  0.31%   134 1387s
+ 136261 54177 1040304.37   53  516 1041185.94 1037982.61  0.31%   134 1393s
+ 136942 54252     cutoff   65      1041185.94 1037994.00  0.31%   134 1399s
+ 137630 54258 1038915.13   49  412 1041185.94 1038005.51  0.31%   134 1405s
+H137725 54186                    1041172.3964 1038006.95  0.30%   134 1405s
+ 137860 54325     cutoff   61      1041172.40 1038010.41  0.30%   134 1411s
+H138267 53448                    1041059.9514 1038012.35  0.29%   134 1411s
+ 138548 53527     cutoff   75      1041059.95 1038025.70  0.29%   134 1418s
+ 139301 53616     cutoff   43      1041059.95 1038040.09  0.29%   134 1425s
+H139302 53616                    1041059.9507 1038040.09  0.29%   134 1425s
+H139672 53616                    1041059.9484 1038041.11  0.29%   134 1425s
+ 140074 53673 1040909.89   66  274 1041059.95 1038051.25  0.29%   134 1431s
+ 140858 53770 1040837.45   55  216 1041059.95 1038065.29  0.29%   134 1437s
+ 141524 53903 1039684.27   58   81 1041059.95 1038081.64  0.29%   134 1444s
+ 142403 53987 1039645.71   57  144 1041059.95 1038099.88  0.28%   135 1451s
+ 143132 54082     cutoff   56      1041059.95 1038111.58  0.28%   135 1458s
+ 143904 54212 infeasible   32      1041059.95 1038123.10  0.28%   135 1465s
+ 144711 54245 infeasible   60      1041059.95 1038140.50  0.28%   135 1472s
+ 145472 54292 infeasible   83      1041059.95 1038157.58  0.28%   135 1479s
+ 146061 54436     cutoff   56      1041059.95 1038167.27  0.28%   135 1486s
+ 146934 54592 1039467.70   60  249 1041059.95 1038180.51  0.28%   135 1493s
+ 147842 54676     cutoff   67      1041059.95 1038195.98  0.28%   135 1502s
+ 148714 54768 1039793.37   65  165 1041059.95 1038212.71  0.27%   135 1509s
+ 149293 54847 1040304.08   63  182 1041059.95 1038221.07  0.27%   135 1516s
+ 150185 54974 1040910.34   67  176 1041059.95 1038238.35  0.27%   135 1524s
+ 151113 55047 1039823.40   66   80 1041059.95 1038255.98  0.27%   135 1531s
+ 151832 55163 1040896.62   72   94 1041059.95 1038267.65  0.27%   136 1538s
+ 152725 55321 1038940.98   52  294 1041059.95 1038284.37  0.27%   136 1545s
+ 153701 55394     cutoff   54      1041059.95 1038297.37  0.27%   136 1553s
+ 154498 55435 1040465.48   56  365 1041059.95 1038305.56  0.26%   136 1559s
+ 155251 55558 1039845.96   57  193 1041059.95 1038325.37  0.26%   136 1566s
+ 156087 55653 1040227.52   46  215 1041059.95 1038336.19  0.26%   136 1574s
+ 156951 55743 1040348.24   58  183 1041059.95 1038350.94  0.26%   136 1581s
+ 157848 55932 1040802.42   70   47 1041059.95 1038367.40  0.26%   136 1589s
+ 158842 55961 1040383.35   64  169 1041059.95 1038377.01  0.26%   136 1596s
+ 159696 55990 1040796.19   57  180 1041059.95 1038390.45  0.26%   136 1603s
+ 160477 56010 1040270.31   60  114 1041059.95 1038405.24  0.26%   136 1609s
+ 160983 56130     cutoff   60      1041059.95 1038413.68  0.25%   136 1616s
+ 161855 56202     cutoff   63      1041059.95 1038428.23  0.25%   136 1624s
+ 162469 56270 1040873.54   35  244 1041059.95 1038442.00  0.25%   136 1632s
+ 163332 56365 1040345.31   42  211 1041059.95 1038453.87  0.25%   136 1638s
+ 164180 56419 1040482.32   55  190 1041059.95 1038467.12  0.25%   136 1645s
+ 165049 56491     cutoff   51      1041059.95 1038482.34  0.25%   137 1651s
+ 165740 56571 1040239.06   70  158 1041059.95 1038495.16  0.25%   137 1658s
+ 166553 56654 1040045.31   30  422 1041059.95 1038508.38  0.25%   137 1665s
+ 167484 56741 1040108.39   90  106 1041059.95 1038518.49  0.24%   137 1671s
+ 168252 56819 1039969.91   62  207 1041059.95 1038530.98  0.24%   137 1678s
+ 169119 56815 1040806.75   64  221 1041059.95 1038543.03  0.24%   137 1685s
+ 169860 56883 1040859.52   73   46 1041059.95 1038556.41  0.24%   137 1692s
+ 170716 56903     cutoff   37      1041059.95 1038567.99  0.24%   137 1699s
+ 171526 56965 1039896.91   62  301 1041059.95 1038581.42  0.24%   137 1706s
+ 172410 57032     cutoff   48      1041059.95 1038593.95  0.24%   137 1713s
+ 173266 57021 1040751.51   70   63 1041059.95 1038605.60  0.24%   137 1720s
+ 174042 57010     cutoff   59      1041059.95 1038620.83  0.23%   137 1726s
+ 174851 57037     cutoff   79      1041059.95 1038631.46  0.23%   137 1734s
+ 175303 57113 1040486.34   73   31 1041059.95 1038639.07  0.23%   137 1741s
+ 176148 57164     cutoff   56      1041059.95 1038650.72  0.23%   137 1748s
+ 177012 57156 1039813.29   24  502 1041059.95 1038660.64  0.23%   137 1755s
+ 177814 57200     cutoff   60      1041059.95 1038673.94  0.23%   137 1763s
+ 178710 57250 1040168.75   75   32 1041059.95 1038687.83  0.23%   137 1770s
+ 179624 57264 1041057.88   75   21 1041059.95 1038697.50  0.23%   137 1777s
+ 180429 57339 1039327.71   48  331 1041059.95 1038711.82  0.23%   137 1784s
+ 181343 57356 1040365.81   64  134 1041059.95 1038722.79  0.22%   137 1790s
+ 182189 57392 1039911.14   67   77 1041059.95 1038737.07  0.22%   137 1797s
+ 183088 57425     cutoff   85      1041059.95 1038747.80  0.22%   137 1804s
+ 183854 57500 1040054.89   37  280 1041059.95 1038757.36  0.22%   137 1810s
+ 184630 57509 1039925.07   76   45 1041059.95 1038768.87  0.22%   137 1817s
+ 185524 57546     cutoff   83      1041059.95 1038778.74  0.22%   137 1824s
+ 186319 57645     cutoff   30      1041059.95 1038788.15  0.22%   137 1830s
+ 187132 57699 1039639.47   59  139 1041059.95 1038796.52  0.22%   137 1837s
+ 187989 57658     cutoff   64      1041059.95 1038807.72  0.22%   137 1843s
+ 188811 57688 1040351.95   88   31 1041059.95 1038816.05  0.22%   137 1850s
+ 189714 57703 1040453.03   58  125 1041059.95 1038832.92  0.21%   137 1856s
+ 190592 57734 infeasible   81      1041059.95 1038839.75  0.21%   137 1863s
+ 191384 57749     cutoff   72      1041059.95 1038848.78  0.21%   137 1870s
+ 192191 57725     cutoff   58      1041059.95 1038860.78  0.21%   137 1876s
+ 192965 57665 1039590.38   29  498 1041059.95 1038878.14  0.21%   137 1883s
+ 193763 57647 1040403.85   41  274 1041059.95 1038888.07  0.21%   137 1890s
+ 194562 57638     cutoff   73      1041059.95 1038899.47  0.21%   137 1896s
+ 195357 57622 1040673.07   73  203 1041059.95 1038909.38  0.21%   137 1904s
+ 196199 57607 1040320.81   42  144 1041059.95 1038921.19  0.21%   137 1911s
+ 197084 57682 1040628.46   62  267 1041059.95 1038933.38  0.20%   137 1917s
+ 197929 57630 1040736.34   58  194 1041059.95 1038940.99  0.20%   137 1924s
+ 198694 57685     cutoff   62      1041059.95 1038954.82  0.20%   137 1931s
+ 199564 57644 1040453.17   67   66 1041059.95 1038966.81  0.20%   137 1937s
+ 200338 57682 1040356.12   58  154 1041059.95 1038977.08  0.20%   137 1944s
+ 201305 57658 1040614.44   59  136 1041059.95 1038987.14  0.20%   137 1951s
+ 202104 57650     cutoff   70      1041059.95 1038999.94  0.20%   137 1957s
+ 202954 57751 1040879.37   83   39 1041059.95 1039011.40  0.20%   137 1964s
+ 203888 57764 1041034.60   59  139 1041059.95 1039020.07  0.20%   137 1970s
+ 204732 57703 1040213.04   67  165 1041059.95 1039032.74  0.19%   137 1977s
+ 205443 57655 1040379.46   60   85 1041059.95 1039042.36  0.19%   137 1983s
+ 206311 57714 infeasible   81      1041059.95 1039055.30  0.19%   137 1989s
+ 207181 57739 1039919.01   30  397 1041059.95 1039065.83  0.19%   137 1996s
+ 207992 57744 infeasible   73      1041059.95 1039073.65  0.19%   137 2003s
+ 208681 57732 1040820.93   54  409 1041059.95 1039085.42  0.19%   137 2010s
+ 209492 57708     cutoff   53      1041059.95 1039095.18  0.19%   137 2016s
+ 210318 57684 1039933.13   62  223 1041059.95 1039110.16  0.19%   137 2022s
+ 211157 57702     cutoff   69      1041059.95 1039120.39  0.19%   137 2029s
+ 212066 57699 1040921.28   67  210 1041059.95 1039127.96  0.19%   137 2036s
+ 212959 57614 1040591.74   61  147 1041059.95 1039141.31  0.18%   137 2044s
+ 213804 57544 1040455.12   68  142 1041059.95 1039154.29  0.18%   137 2050s
+ 214650 57569 1040674.15   69   75 1041059.95 1039166.10  0.18%   137 2057s
+ 215429 57432 1040913.02   58  168 1041059.95 1039176.95  0.18%   137 2064s
+ 216274 57333 1041008.83   69  162 1041059.95 1039190.72  0.18%   137 2071s
+ 217092 57219 1041012.94   88   28 1041059.95 1039202.19  0.18%   137 2077s
+ 217925 57185     cutoff   41      1041059.95 1039213.93  0.18%   137 2084s
+ 218862 57096 1040741.21   83  241 1041059.95 1039225.12  0.18%   137 2090s
+ 219388 57054 1040623.46   59  279 1041059.95 1039233.92  0.18%   137 2098s
+ 220034 57054 1040545.06   68   38 1041059.95 1039242.07  0.17%   137 2105s
+ 220893 56963     cutoff   79      1041059.95 1039249.77  0.17%   137 2111s
+ 221817 56869     cutoff   27      1041059.95 1039264.50  0.17%   137 2118s
+ 222733 56777 1040652.92   63   82 1041059.95 1039275.91  0.17%   137 2125s
+ 223603 56655 1040874.07   63  206 1041059.95 1039290.85  0.17%   137 2131s
+ 224458 56474 1040778.75   88   37 1041059.95 1039302.06  0.17%   137 2138s
+ 225258 56449 infeasible   59      1041059.95 1039315.70  0.17%   137 2144s
+ 226182 56514 1040814.69   58  387 1041059.95 1039323.22  0.17%   137 2152s
+ 227174 56627 1040073.55   74  177 1041059.95 1039332.96  0.17%   137 2159s
+ 228211 56676 1040362.67   58  159 1041059.95 1039344.41  0.16%   137 2167s
+ 229264 56649     cutoff   66      1041059.95 1039353.99  0.16%   137 2173s
+ 230064 56614 1040419.92   61  150 1041059.95 1039361.09  0.16%   137 2179s
+ 230735 56619 1040453.57   85   39 1041059.95 1039369.85  0.16%   137 2185s
+ 231576 56543 1040448.01   44  250 1041059.95 1039377.28  0.16%   137 2191s
+ 232358 56550 1041041.42   67   75 1041059.95 1039387.84  0.16%   137 2197s
+ 233234 56571     cutoff   64      1041059.95 1039395.34  0.16%   136 2203s
+ 234104 56642 1040526.99   86   30 1041059.95 1039405.08  0.16%   136 2209s
+ 234960 56568 infeasible   59      1041059.95 1039412.49  0.16%   136 2214s
+ 235818 56597 1040789.68   68   81 1041059.95 1039420.46  0.16%   136 2220s
+ 236692 56449     cutoff   68      1041059.95 1039432.45  0.16%   136 2226s
+ 237469 56337     cutoff   64      1041059.95 1039441.57  0.16%   136 2232s
+ 238283 56329 1040660.80   85   18 1041059.95 1039451.93  0.15%   136 2238s
+ 239213 56337     cutoff   59      1041059.95 1039460.66  0.15%   136 2244s
+ 240057 56301     cutoff   76      1041059.95 1039464.97  0.15%   136 2250s
+ 240910 56249 1040609.70   78  151 1041059.95 1039478.10  0.15%   136 2256s
+ 241521 56146     cutoff   81      1041059.95 1039484.60  0.15%   136 2262s
+ 242326 56182     cutoff   54      1041059.95 1039495.79  0.15%   136 2268s
+ 243202 56194 1040336.70   85   13 1041059.95 1039503.33  0.15%   135 2277s
+ 244330 56109 1040881.25   68   21 1041059.95 1039516.13  0.15%   135 2282s
+ 245075 56246 1040156.08   77  225 1041059.95 1039526.34  0.15%   135 2287s
+ 246000 56210 1040868.30   58  216 1041059.95 1039533.15  0.15%   135 2293s
+ 246768 56165     cutoff   58      1041059.95 1039539.39  0.15%   135 2298s
+ 247600 56148     cutoff   39      1041059.95 1039546.77  0.15%   135 2304s
+ 248406 56164 1040137.22   77   94 1041059.95 1039555.35  0.14%   135 2309s
+ 249220 56081 1040086.77   74  156 1041059.95 1039563.94  0.14%   135 2314s
+ 250062 55973     cutoff   65      1041059.95 1039571.93  0.14%   134 2319s
+ 250754 56033 1040214.06   73  214 1041059.95 1039583.22  0.14%   134 2325s
+ 251696 56026 1039881.85   63  303 1041059.95 1039588.72  0.14%   134 2330s
+ 251983 56060     cutoff   68      1041059.95 1039589.38  0.14%   134 2336s
+ 252875 55914     cutoff   69      1041059.95 1039601.51  0.14%   134 2341s
+ 253544 55917 1040265.61   75   22 1041059.95 1039609.46  0.14%   134 2347s
+ 254359 55875 1040727.17   84    9 1041059.95 1039617.47  0.14%   134 2352s
+ 255232 55714 1040281.62   67   71 1041059.95 1039626.13  0.14%   134 2358s
+ 255990 55581 1040758.26   52  479 1041059.95 1039634.23  0.14%   134 2363s
+ 256782 55489 infeasible   59      1041059.95 1039646.28  0.14%   134 2368s
+ 257736 55417     cutoff   78      1041059.95 1039655.65  0.13%   134 2374s
+ 258572 55350     cutoff   69      1041059.95 1039661.61  0.13%   134 2380s
+ 259363 55284     cutoff   61      1041059.95 1039673.23  0.13%   133 2385s
+ 260211 55268 1040544.20   77   33 1041059.95 1039679.65  0.13%   133 2391s
+ 261141 55210 infeasible   31      1041059.95 1039685.79  0.13%   133 2396s
+ 261998 55064     cutoff   66      1041059.95 1039694.74  0.13%   133 2402s
+ 262677 54999 1039877.92   72   99 1041059.95 1039703.94  0.13%   133 2408s
+ 263488 54867 1041029.54   41  179 1041059.95 1039713.29  0.13%   133 2413s
+ 264253 54798 1040181.23   75  192 1041059.95 1039721.62  0.13%   133 2419s
+ 265126 54744 1040570.19   85   24 1041059.95 1039731.22  0.13%   133 2424s
+ 265996 54634     cutoff   61      1041059.95 1039737.44  0.13%   133 2430s
+ 266780 54538     cutoff   68      1041059.95 1039746.17  0.13%   133 2435s
+ 267642 54442 1040616.33   57  293 1041059.95 1039755.03  0.13%   132 2441s
+ 268598 54436 1040135.80   82   84 1041059.95 1039763.23  0.12%   132 2447s
+ 269542 54326     cutoff   69      1041059.95 1039769.60  0.12%   132 2455s
+ 270698 54250 infeasible   51      1041059.95 1039780.42  0.12%   132 2460s
+ 271474 54274     cutoff   59      1041059.95 1039788.44  0.12%   132 2465s
+ 272342 54175 1040513.48   58   58 1041059.95 1039794.57  0.12%   132 2470s
+ 273159 54199 1041021.24   78   21 1041059.95 1039800.97  0.12%   132 2475s
+ 273513 54094     cutoff   66      1041059.95 1039801.55  0.12%   131 2480s
+ 274386 54060     cutoff   74      1041059.95 1039814.81  0.12%   131 2485s
+ 275311 54200     cutoff   59      1041059.95 1039822.95  0.12%   131 2490s
+ 276299 54201 1040810.53   54  394 1041059.95 1039827.63  0.12%   131 2496s
+ 277261 54274 1040167.10   69  161 1041059.95 1039835.80  0.12%   131 2501s
+ 278252 54220 1041009.14   98    6 1041059.95 1039842.47  0.12%   130 2506s
+ 279159 54182     cutoff   62      1041059.95 1039850.70  0.12%   130 2510s
+ 280012 54252     cutoff  109      1041059.95 1039858.77  0.12%   130 2515s
+ 280907 54278 1040928.57   65  252 1041059.95 1039864.52  0.11%   130 2520s
+*280993 54278              82    1041059.9447 1039864.52  0.11%   130 2520s
+ 281780 54235 1040801.62   92   35 1041059.94 1039870.29  0.11%   130 2525s
+ 282681 54233     cutoff   83      1041059.94 1039876.86  0.11%   130 2530s
+ 283269 54295 1040742.73   59  180 1041059.94 1039881.23  0.11%   129 2535s
+ 284229 54423     cutoff   81      1041059.94 1039887.07  0.11%   129 2543s
+ 285466 54493 1040793.81  103    3 1041059.94 1039893.90  0.11%   129 2548s
+ 286298 54642 1040851.20   79   24 1041059.94 1039900.03  0.11%   129 2553s
+ 287268 54795 1040005.44   74   83 1041059.94 1039903.76  0.11%   128 2558s
+ 288314 54858     cutoff   62      1041059.94 1039908.79  0.11%   128 2562s
+ 289146 54870 1040997.77   78   14 1041059.94 1039912.98  0.11%   128 2567s
+ 290026 54886     cutoff   90      1041059.94 1039916.45  0.11%   128 2572s
+ 290830 55007 1040449.01   68  177 1041059.94 1039921.91  0.11%   128 2576s
+ 291765 55024     cutoff   70      1041059.94 1039926.42  0.11%   127 2581s
+ 292609 55043 1040448.68   29  453 1041059.94 1039928.90  0.11%   127 2585s
+ 293435 55025 1040843.54   81   29 1041059.94 1039936.57  0.11%   127 2590s
+ 295132 55061 1040644.67   80   38 1041059.94 1039944.47  0.11%   127 2599s
+ 296015 55056 1040845.47   80   48 1041059.94 1039951.03  0.11%   126 2603s
+ 296730 55198 1040356.10   81   18 1041059.94 1039954.84  0.11%   126 2608s
+ 297622 55168 1040635.73   78   42 1041059.94 1039958.95  0.11%   126 2612s
+ 298461 55264     cutoff   71      1041059.94 1039964.00  0.11%   126 2616s
+ 299302 55350 1040860.45   79   17 1041059.94 1039967.64  0.10%   126 2624s
+ 300793 55430 1040616.25   81   29 1041059.94 1039974.37  0.10%   125 2628s
+ 301643 55441 infeasible   89      1041059.94 1039977.60  0.10%   125 2633s
+ 302494 55532     cutoff   66      1041059.94 1039984.20  0.10%   125 2637s
+ 303333 55549 1040978.54   93   16 1041059.94 1039987.64  0.10%   125 2641s
+ 304199 55588     cutoff   76      1041059.94 1039992.33  0.10%   124 2645s
+ 305091 55643 1041032.76  109   12 1041059.94 1039996.50  0.10%   124 2650s
+ 306725 55756 1040941.34   77   31 1041059.94 1040004.27  0.10%   124 2658s
+ 307494 55687     cutoff   52      1041059.94 1040007.60  0.10%   124 2662s
+ 308323 55707 1040638.84   66  102 1041059.94 1040012.15  0.10%   123 2666s
+ 309160 55771     cutoff   34      1041059.94 1040016.30  0.10%   123 2671s
+
+Cutting planes:
+  Gomory: 20
+  Cover: 208
+  Implied bound: 46
+  MIR: 1289
+  Mixing: 11
+  StrongCG: 5
+  Flow cover: 527
+  GUB cover: 11
+  Inf proof: 90
+  Zero half: 44
+  Mod-K: 1
+  RLT: 13
+  Relax-and-lift: 121
+
+Explored 310065 nodes (38143500 simplex iterations) in 2671.48 seconds (4860.53 work units)
+Thread count was 8 (of 16 available processors)
+
+Solution count 10: 1.04106e+06 1.04106e+06 1.04106e+06 ... 1.04133e+06
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 1.041059951420e+06, best bound 1.040021840166e+06, gap 0.0997%
+[RH state] QuESt/Egret storage detected: 1 units.
+[RH state] Extracting SocStorage at boundary t = 20
+[RH state] Carryover SoC GESS_0: 0.5000
+
+################################################################ 
+Solving fixed-commitment dispatch... 
+################################################################
+Fixing stitched solution to model...
+Read LP format model from file /tmp/tmp01chjjbb.pyomo.lp
+Reading time = 0.94 seconds
+x1: 43977 rows, 30282 columns, 499122 nonzeros
+Set parameter MIPGap to value 0.001
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 9.6 (Plow)")
+Gurobi Compute Server Worker version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 8.10 (Ootpa)")
+
+CPU model: AMD EPYC 72F3 8-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 8 threads
+
+Non-default parameters:
+MIPGap  0.001
+
+Optimize a model with 43977 rows, 30282 columns and 499122 nonzeros (Min)
+Model fingerprint: 0xf503c995
+Model has 7913 linear objective coefficients
+Variable types: 29057 continuous, 1225 integer (1225 binary)
+Coefficient statistics:
+  Matrix range     [8e-07, 1e+04]
+  Objective range  [1e+00, 1e+08]
+  Bounds range     [1e-03, 9e+00]
+  RHS range        [1e-03, 2e+04]
+
+Found heuristic solution: objective 7.165120e+10
+Presolve removed 40295 rows and 23663 columns
+Presolve time: 0.58s
+Presolved: 3682 rows, 6619 columns, 102113 nonzeros
+Found heuristic solution: objective 7.153193e+10
+Variable types: 6619 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 1.212751e+06, 2103 iterations, 0.03 seconds (0.06 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    1212750.7554 1212750.76  0.00%     -    0s
+
+Explored 1 nodes (2103 simplex iterations) in 0.66 seconds (1.01 work units)
+Thread count was 8 (of 16 available processors)
+
+Solution count 2: 1.21275e+06 7.16512e+10 
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 1.212750755431e+06, best bound 1.212750755417e+06, gap 0.0000%
+RH Objective: 1212750.76
+RH Build Time (secs): 5.8623
+RH Solve Time (secs): 3351.7433
+Gurobi Solve Time (secs): 2675.906
+Dispatch Build Time (secs): 3.2923
+Dispatch Solve Time (secs): 4.7314
+################################################################ 
+RH solution complete 
+################################################################
+Solve times according to Gurobi: 2675.9059915542603
+Fixed solution saved to: /home/vdiazpa/quest_PCM/RH_benchmark/runs/R042/outputs/RH_solution.csv
+Excel summary file saved to: /home/vdiazpa/quest_PCM/RH_benchmark/runs/R042/outputs/market_results_RH/PCM_RTS_GMLC_2026-12-01_09-43/simulation_summary.xlsx
+Results saved to: /home/vdiazpa/quest_PCM/RH_benchmark/runs/R042/outputs/market_results_RH/PCM_RTS_GMLC_2026-12-01_09-43
+
+Compute Server communication statistics:
+  Sent: 5.037 MB in 92 msgs and 4.41s (1.14 MB/s)
+  Received: 0.499 MB in 2431 msgs and 3345.04s (0.00 MB/s)
+
+Job finished: 2026-12-01 09:44:10
+SUCCESS: Run R042 completed (Job 1669284).

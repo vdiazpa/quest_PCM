@@ -8,3 +8,6 @@
 Data/
 Results/
 config/
+
+/RH_benchmark/runs/
+/RH_benchmark/slurm_logs/

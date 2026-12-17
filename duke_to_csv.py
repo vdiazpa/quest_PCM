@@ -60,7 +60,7 @@ bus_df.to_csv(os.path.join(folder_with_data, "bus.csv"), index=False)
 # NonSpin offer MW,NonSpin offer $/MW/hr,Supp offer MW,Supp offer $/MW/hr
 # Type is QuESt modeling type. Renewable = curtailable, Fixed Reneable = Non-curtailable. 
 
-gen_data = pd.read_csv(os.path.join(folder_with_data, "data_genparams_partial.csv"))
+gen_data = pd.read_csv(os.path.join(folder_with_data, "data_genparams_partial_Interim_P1.csv"))
 
 gen_uid = gen_data["name"].to_list()
 gen_data["node"] = gen_data["node"].apply(lambda x: "n_" + str(x))
@@ -131,7 +131,7 @@ gen_df.to_csv(os.path.join(folder_with_data, "gen.csv"), index=False)
 
 #----------------------Create storage CSV for QuESt PCM
 
-sto_data = pd.read_csv(os.path.join(folder_with_data, "data_batparams_Interim_P2.csv"))
+sto_data = pd.read_csv(os.path.join(folder_with_data, "data_batparams_Interim_P1.csv"))
 
 # Storage ID,Bus ID,In Service,Rated Power MW,Rated Capacity MWh,Capacity Retention Rate,Conversion Efficiency,Battery Discharging Cost $/MWh,Initial SoC,Minimum SoC,Maximum SoC
 
@@ -158,13 +158,12 @@ bat_df.to_csv(os.path.join(folder_with_data, "battery_storage.csv"), index=False
 
 # Year,Month,Day,Period,212_CSP_1,122_HYDRO_1,122_HYDRO_2,122_HYDRO_3,122_HYDRO_4,122_HYDRO_5,122
 
-solar_data = pd.read_csv(os.path.join(folder_with_data, "data_solar_2023.csv"))
+solar_data = pd.read_csv(os.path.join(folder_with_data, "data_solar_2023.csv"), index_col=0)
 hydro_data = pd.read_csv(os.path.join(folder_with_data, "data_hydro_H.csv"))
-# wind_data  = pd.read_csv(os.path.join(folder_with_data, "data_wind_2023.csv"), index_col=0)
-# offshore_wind_data=pd.read_csv(os.path.join(folder_with_data, "data_offshore_wind_2023.csv"), index_col=0)
+wind_data  = pd.read_csv(os.path.join(folder_with_data, "data_wind_2023.csv"), index_col=0)
+offshore_wind_data=pd.read_csv(os.path.join(folder_with_data, "data_offshore_wind_2023.csv"), index_col=0)
 
-# renewable_data = pd.concat([solar_data, hydro_data, wind_data, offshore_wind_data], axis=1)
-renewable_data = pd.concat([solar_data, hydro_data], axis=1)
+renewable_data = pd.concat([solar_data, hydro_data, wind_data, offshore_wind_data], axis=1)
 
 dates = pd.date_range(start="2023-01-01 00:00:00", periods=len(renewable_data), freq="h")
 
@@ -181,22 +180,16 @@ renewable_data.to_csv(os.path.join(folder_with_data, "renewable_timeseries_DA.cs
 #-------------------- Create load CSV for QuESt PCM
 
 
-load_data = pd.read_csv(os.path.join(folder_with_data, "data_load_2023.csv"))
+load_data = pd.read_csv(os.path.join(folder_with_data, "data_load_2023.csv"), index_col=0)
 
-time_columns = ["Year", "Month", "Day", "Period"]
-existing_time_columns = [column for column in time_columns if column in load_data.columns]
-if existing_time_columns:
-    if load_data.columns[:4].tolist() != time_columns:
-        raise ValueError("Load data must have either no time columns or leading Year, Month, Day, Period columns.")
-else:
-    dates = pd.date_range(start="2023-01-01 00:00:00", periods=len(load_data), freq="h")
+dates = pd.date_range(start="2023-01-01 00:00:00", periods=len(load_data), freq="h")
 
-    load_data.insert(0, "Period", dates.hour + 1)
-    load_data.insert(0, "Day", dates.day)
-    load_data.insert(0, "Month", dates.month)
-    load_data.insert(0, "Year", dates.year)
+load_data.insert(0, "Period", dates.hour + 1)
+load_data.insert(0, "Day", dates.day)
+load_data.insert(0, "Month", dates.month)
+load_data.insert(0, "Year", dates.year)
 
 # print(load_data.head())
 
-load_data.to_csv(os.path.join(folder_with_data, "load_timeseries_DA.csv"), index=False)
+load_data.to_csv(os.path.join(folder_with_data, "osm_equal_recipient_existing_load_buses_snap10.csv"), index=False)
 

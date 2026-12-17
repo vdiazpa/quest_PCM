@@ -1,0 +1,570 @@
+Job started: 2026-12-01 08:47:56
+Running experiment with run_id: R045
+Run configuration: run_id                         R045
+solve_method                     RH
+system                     RTS_GMLC
+start_date                3/10/2020
+horizon_length                   24
+F                               6.0
+L                               NaN
+relax_l                         NaN
+seed                              3
+mipgap                        0.001
+rh_window_mode    remaining_horizon
+Name: 44, dtype: object
+Completed reading csv files!
+DATA Warning: The first startup lag for thermal generator=101_STEAM_3 (Lag = 3 hr does not equal the minimum down time 4.0 hr). Setting startup_fuel to [[4.0, 5284.8]].
+DATA Warning: The first startup lag for thermal generator=101_STEAM_4 (Lag = 3 hr does not equal the minimum down time 4.0 hr). Setting startup_fuel to [[4.0, 5284.8]].
+DATA Warning: The first startup lag for thermal generator=102_STEAM_3 (Lag = 3 hr does not equal the minimum down time 4.0 hr). Setting startup_fuel to [[4.0, 5284.8]].
+DATA Warning: The first startup lag for thermal generator=102_STEAM_4 (Lag = 3 hr does not equal the minimum down time 4.0 hr). Setting startup_fuel to [[4.0, 5284.8]].
+DATA Warning: The first startup lag for thermal generator=107_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=113_CT_1 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=113_CT_2 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=113_CT_3 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=113_CT_4 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=115_STEAM_3 (Lag = 3 hr does not equal the minimum down time 8.0 hr). Setting startup_fuel to [[8.0, 10778.1]].
+DATA Warning: The first startup lag for thermal generator=116_STEAM_1 (Lag = 3 hr does not equal the minimum down time 8.0 hr). Setting startup_fuel to [[8.0, 10778.1]].
+DATA Warning: The first startup lag for thermal generator=118_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=123_STEAM_2 (Lag = 3 hr does not equal the minimum down time 8.0 hr). Setting startup_fuel to [[8.0, 10778.1]].
+DATA Warning: The first startup lag for thermal generator=123_STEAM_3 (Lag = 8 hr does not equal the minimum down time 48.0 hr). Setting startup_fuel to [[48.0, 17384.1]].
+DATA Warning: The first startup lag for thermal generator=123_CT_1 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=123_CT_4 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=123_CT_5 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=201_STEAM_3 (Lag = 3 hr does not equal the minimum down time 4.0 hr). Setting startup_fuel to [[4.0, 5284.8]].
+DATA Warning: The first startup lag for thermal generator=202_STEAM_3 (Lag = 3 hr does not equal the minimum down time 4.0 hr). Setting startup_fuel to [[4.0, 5284.8]].
+DATA Warning: The first startup lag for thermal generator=202_STEAM_4 (Lag = 3 hr does not equal the minimum down time 4.0 hr). Setting startup_fuel to [[4.0, 5284.8]].
+DATA Warning: The first startup lag for thermal generator=207_CT_1 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=207_CT_2 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=213_CC_3 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=213_CT_1 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=213_CT_2 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=215_CT_4 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=215_CT_5 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=216_STEAM_1 (Lag = 3 hr does not equal the minimum down time 8.0 hr). Setting startup_fuel to [[8.0, 10778.1]].
+DATA Warning: The first startup lag for thermal generator=218_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=221_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=223_STEAM_1 (Lag = 3 hr does not equal the minimum down time 8.0 hr). Setting startup_fuel to [[8.0, 10778.1]].
+DATA Warning: The first startup lag for thermal generator=223_STEAM_2 (Lag = 3 hr does not equal the minimum down time 8.0 hr). Setting startup_fuel to [[8.0, 10778.1]].
+DATA Warning: The first startup lag for thermal generator=223_STEAM_3 (Lag = 8 hr does not equal the minimum down time 48.0 hr). Setting startup_fuel to [[48.0, 17384.1]].
+DATA Warning: The first startup lag for thermal generator=223_CT_4 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=223_CT_5 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=223_CT_6 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=301_CT_3 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=301_CT_4 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=302_CT_3 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=302_CT_4 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=307_CT_1 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=307_CT_2 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=313_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=315_CT_6 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=315_CT_7 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=315_CT_8 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=316_STEAM_1 (Lag = 3 hr does not equal the minimum down time 8.0 hr). Setting startup_fuel to [[8.0, 10778.1]].
+DATA Warning: The first startup lag for thermal generator=318_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=321_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=322_CT_5 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=322_CT_6 (Lag = 0 hr does not equal the minimum down time 2.2 hr). Setting startup_fuel to [[2.2, 1457.4]].
+DATA Warning: The first startup lag for thermal generator=323_CC_1 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=323_CC_2 (Lag = 0 hr does not equal the minimum down time 4.5 hr). Setting startup_fuel to [[4.5, 7215.1]].
+DATA Warning: The first startup lag for thermal generator=121_NUCLEAR_1 (Lag = 9999 hr does not equal the minimum down time 48.0 hr). Setting startup_fuel to [[48.0, 78978.0]].
+EGRET-compatible input JSON files created!
+
+
+Window 1/4: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24] | fix (1, 6)
+Relaxed lookahead binary components:
+  UnitOn: 1314
+  UnitStart: 1314
+  UnitStop: 1314
+  StartupIndicator: 1155
+  InputStorage: 18
+  OutputStorage: 18
+  RegulationOn: 1296
+Read LP format model from file /tmp/tmplgnf06jl.pyomo.lp
+Reading time = 1.02 seconds
+x1: 43977 rows, 37314 columns, 562831 nonzeros
+Set parameter MIPGap to value 0.001
+Set parameter Seed to value 3
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 9.6 (Plow)")
+Gurobi Compute Server Worker version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 8.10 (Ootpa)")
+
+CPU model: AMD EPYC 72F3 8-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 8 threads
+
+Non-default parameters:
+MIPGap  0.001
+Seed  3
+
+Optimize a model with 43977 rows, 37314 columns and 562831 nonzeros (Min)
+Model fingerprint: 0xb79418d8
+Model has 9664 linear objective coefficients
+Variable types: 35486 continuous, 1828 integer (1828 binary)
+Coefficient statistics:
+  Matrix range     [8e-07, 6e+04]
+  Objective range  [1e+00, 1e+08]
+  Bounds range     [1e-03, 9e+00]
+  RHS range        [1e-01, 5e+01]
+
+Presolve removed 15753 rows and 10713 columns
+Presolve time: 0.66s
+Presolved: 28224 rows, 26601 columns, 236764 nonzeros
+Variable types: 25699 continuous, 902 integer (902 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.30s (can be avoided by choosing Method=3)
+
+Solved with primal simplex
+
+Use crossover to convert LP symmetric solution to basic solution...
+Crossover time: 0.04 seconds (0.05 work units)
+
+Root relaxation: objective 1.176176e+06, 35484 iterations, 2.08 seconds (2.87 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1176176.01    0   23          - 1176176.01      -     -    2s
+H    0     0                    1184334.9899 1176176.01  0.69%     -    3s
+H    0     0                    1183697.0799 1176176.01  0.64%     -    3s
+     0     0 1177527.80    0    9 1183697.08 1177527.80  0.52%     -    3s
+     0     0 1177549.36    0    7 1183697.08 1177549.36  0.52%     -    3s
+     0     0 1177550.95    0    9 1183697.08 1177550.95  0.52%     -    4s
+     0     0 1177552.29    0    9 1183697.08 1177552.29  0.52%     -    4s
+     0     0 1177561.15    0    9 1183697.08 1177561.15  0.52%     -    4s
+     0     0 1177561.15    0    9 1183697.08 1177561.15  0.52%     -    4s
+     0     2 1177561.15    0    9 1183697.08 1177561.15  0.52%     -    4s
+*    4     6               2    1178689.9725 1177632.30  0.09%   160    4s
+
+Cutting planes:
+  Gomory: 3
+  Cover: 7
+  Implied bound: 1
+  MIR: 24
+  Flow cover: 32
+  RLT: 1
+  Relax-and-lift: 1
+
+Explored 7 nodes (37319 simplex iterations) in 4.61 seconds (6.93 work units)
+Thread count was 8 (of 16 available processors)
+
+Solution count 3: 1.17869e+06 1.1837e+06 1.18433e+06 
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 1.178689972461e+06, best bound 1.178109927368e+06, gap 0.0492%
+[RH state] QuESt/Egret storage detected: 1 units.
+[RH state] Extracting SocStorage at boundary t = 6
+[RH state] Carryover SoC GESS_0: 0.5981
+
+Window 2/4: [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24] | fix (7, 12)
+[RH state] Storage exists in md_window
+[RH state] Set GESS_0 initial_state_of_charge = 0.5981
+Relaxed lookahead binary components:
+  UnitOn: 876
+  UnitStart: 876
+  UnitStop: 876
+  StartupIndicator: 735
+  InputStorage: 12
+  OutputStorage: 12
+  RegulationOn: 864
+Read LP format model from file /tmp/tmpn05o0g0q.pyomo.lp
+Reading time = 0.82 seconds
+x1: 32905 rows, 27893 columns, 420968 nonzeros
+Set parameter MIPGap to value 0.001
+Set parameter Seed to value 3
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 9.6 (Plow)")
+Gurobi Compute Server Worker version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 8.10 (Ootpa)")
+
+CPU model: AMD EPYC 72F3 8-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 8 threads
+
+Non-default parameters:
+MIPGap  0.001
+Seed  3
+
+Optimize a model with 32905 rows, 27893 columns and 420968 nonzeros (Min)
+Model fingerprint: 0xc3c1ae15
+Model has 7270 linear objective coefficients
+Variable types: 26071 continuous, 1822 integer (1822 binary)
+Coefficient statistics:
+  Matrix range     [8e-07, 6e+04]
+  Objective range  [1e+00, 1e+08]
+  Bounds range     [1e-03, 9e+00]
+  RHS range        [1e-01, 5e+01]
+
+Presolve removed 12143 rows and 8316 columns
+Presolve time: 0.60s
+Presolved: 20762 rows, 19577 columns, 178193 nonzeros
+Variable types: 18671 continuous, 906 integer (906 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.00s
+
+Solved with dual simplex
+
+Use crossover to convert LP symmetric solution to basic solution...
+Crossover time: 0.03 seconds (0.03 work units)
+
+Root relaxation: objective 9.073494e+05, 12323 iterations, 0.69 seconds (0.98 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 907349.399    0   54          - 907349.399      -     -    1s
+H    0     0                    973324.94364 907349.399  6.78%     -    1s
+H    0     0                    964459.52497 907349.399  5.92%     -    1s
+     0     0 910026.766    0   85 964459.525 910026.766  5.64%     -    1s
+     0     0 910092.747    0   81 964459.525 910092.747  5.64%     -    1s
+     0     0 911680.224    0  111 964459.525 911680.224  5.47%     -    2s
+     0     0 911680.224    0  108 964459.525 911680.224  5.47%     -    2s
+     0     0 911978.411    0  112 964459.525 911978.411  5.44%     -    2s
+     0     0 911978.411    0  117 964459.525 911978.411  5.44%     -    2s
+     0     0 911978.411    0  116 964459.525 911978.411  5.44%     -    2s
+     0     0 913378.749    0  117 964459.525 913378.749  5.30%     -    2s
+     0     0 916332.130    0  115 964459.525 916332.130  4.99%     -    2s
+     0     0 916393.151    0  129 964459.525 916393.151  4.98%     -    2s
+     0     0 917770.524    0  145 964459.525 917770.524  4.84%     -    3s
+     0     0 917770.524    0  146 964459.525 917770.524  4.84%     -    3s
+     0     0 917770.524    0  149 964459.525 917770.524  4.84%     -    3s
+     0     0 917770.524    0  142 964459.525 917770.524  4.84%     -    3s
+     0     0 918565.044    0  136 964459.525 918565.044  4.76%     -    3s
+     0     0 918565.044    0  142 964459.525 918565.044  4.76%     -    3s
+     0     0 918565.044    0  155 964459.525 918565.044  4.76%     -    3s
+     0     0 918565.044    0  162 964459.525 918565.044  4.76%     -    3s
+     0     0 918565.044    0  165 964459.525 918565.044  4.76%     -    3s
+     0     0 918565.044    0  159 964459.525 918565.044  4.76%     -    3s
+     0     0 918565.044    0  164 964459.525 918565.044  4.76%     -    3s
+     0     0 918565.044    0  165 964459.525 918565.044  4.76%     -    3s
+H    0     0                    930373.61728 918565.044  1.27%     -    4s
+     0     0 918682.112    0  134 930373.617 918682.112  1.26%     -    4s
+     0     0 918977.823    0  143 930373.617 918977.823  1.22%     -    4s
+     0     0 919365.147    0  151 930373.617 919365.147  1.18%     -    4s
+     0     0 919365.147    0  150 930373.617 919365.147  1.18%     -    4s
+     0     0 919365.147    0  150 930373.617 919365.147  1.18%     -    4s
+     0     0 919576.790    0  167 930373.617 919576.790  1.16%     -    4s
+     0     0 919577.002    0  167 930373.617 919577.002  1.16%     -    4s
+     0     0 919577.002    0  167 930373.617 919577.002  1.16%     -    4s
+     0     0 919577.002    0  163 930373.617 919577.002  1.16%     -    4s
+     0     2 919577.002    0  163 930373.617 919577.002  1.16%     -    5s
+   381   313 925200.469   43   22 930373.617 919577.002  1.16%   168   10s
+*  590   420              44    930141.43718 919950.298  1.10%   140   12s
+H  597   428                    928933.20566 919950.298  0.97%   139   13s
+*  757   482              47    927624.62308 919950.298  0.83%   121   14s
+   839   449 926924.711   22   29 927624.623 919950.298  0.83%   115   15s
+H  890   464                    927572.87608 919950.298  0.82%   112   15s
+* 1108   499              39    927224.92913 921722.982  0.59%   102   16s
+* 1109   497              38    927182.90377 921722.982  0.59%   102   16s
+* 1110   493              37    927156.90608 921722.982  0.59%   102   16s
+* 1424   605              40    927095.88584 922677.061  0.48%  93.6   18s
+* 1426   604              38    927049.12036 922677.061  0.47%  93.5   18s
+  1698   754 infeasible   28      927049.120 922957.183  0.44%  90.8   20s
+* 2283  1001              34    926976.38593 923176.497  0.41%  80.8   23s
+  2367  1002 925928.025   27  163 926976.386 923221.413  0.41%  80.6   28s
+  2369  1003 925747.591   22   53 926976.386 923221.413  0.41%  80.5   30s
+H 2376   957                    926976.38544 923221.413  0.41%  80.3   33s
+  2381   960 925995.663   22  121 926976.385 923221.413  0.41%  80.1   36s
+  2416   967 923221.413   21  107 926976.385 923221.413  0.41%  96.5   40s
+H 2660   956                    926976.38518 923221.413  0.41%  96.7   43s
+  2787   990 924849.919   27   46 926976.385 923221.413  0.41%  96.0   45s
+H 2814   944                    926976.37947 923221.413  0.41%  95.6   45s
+  3578   954 926642.135   42   29 926976.379 923763.313  0.35%  92.6   50s
+H 3613   893                    926864.39007 923840.386  0.33%  92.4   50s
+  4045   859 926384.568   32   56 926864.390 924080.486  0.30%  91.5   55s
+H 4053   813                    926819.08021 924146.105  0.29%  91.4   55s
+  5119   715 925623.363   29   46 926819.080 924517.912  0.25%  86.5   61s
+H 5132   715                    926819.07960 924517.912  0.25%  86.5   61s
+  5826   771 925941.188   39   50 926819.080 924868.101  0.21%  86.1   65s
+* 6279   709              42    926591.76849 924974.413  0.17%  84.8   68s
+* 6283   709              41    926591.76718 924974.413  0.17%  84.8   68s
+* 6474   647              44    926545.00351 925041.928  0.16%  84.6   69s
+  6619   603 926149.376   29  113 926545.004 925255.472  0.14%  84.1   70s
+* 6853   468              38    926445.95727 925310.938  0.12%  83.4   71s
+H 7132   315                    926445.95701 925411.991  0.11%  82.6   73s
+H 7204   315                    926445.94938 925456.524  0.11%  82.4   73s
+
+Cutting planes:
+  Gomory: 14
+  Cover: 27
+  Implied bound: 6
+  MIR: 124
+  Mixing: 3
+  StrongCG: 2
+  Flow cover: 81
+  GUB cover: 4
+  Inf proof: 12
+  Zero half: 6
+  RLT: 3
+  Relax-and-lift: 2
+
+Explored 7333 nodes (619497 simplex iterations) in 73.09 seconds (115.43 work units)
+Thread count was 8 (of 16 available processors)
+
+Solution count 10: 926446 926446 926545 ... 927096
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 9.264459493828e+05, best bound 9.257140978310e+05, gap 0.0790%
+[RH state] QuESt/Egret storage detected: 1 units.
+[RH state] Extracting SocStorage at boundary t = 6
+[RH state] Carryover SoC GESS_0: 0.8981
+
+Window 3/4: [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24] | fix (13, 18)
+[RH state] Storage exists in md_window
+[RH state] Set GESS_0 initial_state_of_charge = 0.8981
+Relaxed lookahead binary components:
+  UnitOn: 438
+  UnitStart: 438
+  UnitStop: 438
+  StartupIndicator: 315
+  InputStorage: 6
+  OutputStorage: 6
+  RegulationOn: 432
+Read LP format model from file /tmp/tmpv5wmglhl.pyomo.lp
+Reading time = 0.61 seconds
+x1: 21848 rows, 18404 columns, 278787 nonzeros
+Set parameter MIPGap to value 0.001
+Set parameter Seed to value 3
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 9.6 (Plow)")
+Gurobi Compute Server Worker version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 8.10 (Ootpa)")
+
+CPU model: AMD EPYC 72F3 8-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 8 threads
+
+Non-default parameters:
+MIPGap  0.001
+Seed  3
+
+Optimize a model with 21848 rows, 18404 columns and 278787 nonzeros (Min)
+Model fingerprint: 0x1eeefd51
+Model has 4807 linear objective coefficients
+Variable types: 16598 continuous, 1806 integer (1806 binary)
+Coefficient statistics:
+  Matrix range     [8e-07, 6e+04]
+  Objective range  [1e+00, 1e+08]
+  Bounds range     [1e-03, 8e+00]
+  RHS range        [2e-02, 5e+01]
+
+Found heuristic solution: objective 4.417268e+10
+Presolve removed 8560 rows and 5851 columns
+Presolve time: 0.40s
+Presolved: 13288 rows, 12553 columns, 113836 nonzeros
+Variable types: 11679 continuous, 874 integer (874 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+Concurrent spin time: 0.03s
+
+Solved with dual simplex
+
+Use crossover to convert LP symmetric solution to basic solution...
+Crossover time: 0.01 seconds (0.01 work units)
+
+Root relaxation: objective 5.633355e+05, 6517 iterations, 0.27 seconds (0.40 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 563335.506    0   23 4.4173e+10 563335.506   100%     -    0s
+H    0     0                    601195.27673 563335.506  6.30%     -    0s
+     0     0 566633.331    0   13 601195.277 566633.331  5.75%     -    0s
+H    0     0                    567935.89529 566633.859  0.23%     -    0s
+     0     0 567136.390    0   14 567935.895 567136.390  0.14%     -    1s
+     0     0 567154.825    0   13 567935.895 567154.825  0.14%     -    1s
+     0     0 567272.684    0   13 567935.895 567272.684  0.12%     -    1s
+     0     0 567349.393    0   18 567935.895 567349.393  0.10%     -    1s
+     0     0          -    0      567935.895 567410.097  0.09%     -    1s
+
+Cutting planes:
+  Gomory: 2
+  Lift-and-project: 1
+  Cover: 4
+  Implied bound: 3
+  MIR: 18
+  Flow cover: 15
+  RLT: 2
+
+Explored 1 nodes (6761 simplex iterations) in 1.28 seconds (1.92 work units)
+Thread count was 8 (of 16 available processors)
+
+Solution count 3: 567936 601195 4.41727e+10 
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 5.679358952855e+05, best bound 5.674100970573e+05, gap 0.0926%
+[RH state] QuESt/Egret storage detected: 1 units.
+[RH state] Extracting SocStorage at boundary t = 6
+[RH state] Carryover SoC GESS_0: 1.0000
+
+Window 4/4: [19, 20, 21, 22, 23, 24] | fix (19, 24)
+[RH state] Storage exists in md_window
+[RH state] Set GESS_0 initial_state_of_charge = 1.0000
+no lookahead in this window, no binaries relaxed
+Read LP format model from file /tmp/tmpm4tm3sqp.pyomo.lp
+Reading time = 0.42 seconds
+x1: 10842 rows, 9071 columns, 137934 nonzeros
+Set parameter MIPGap to value 0.001
+Set parameter Seed to value 3
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 9.6 (Plow)")
+Gurobi Compute Server Worker version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 8.10 (Ootpa)")
+
+CPU model: AMD EPYC 72F3 8-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 8 threads
+
+Non-default parameters:
+MIPGap  0.001
+Seed  3
+
+Optimize a model with 10842 rows, 9071 columns and 137934 nonzeros (Min)
+Model fingerprint: 0x9a0ead3a
+Model has 2388 linear objective coefficients
+Variable types: 7237 continuous, 1834 integer (1834 binary)
+Coefficient statistics:
+  Matrix range     [8e-07, 6e+04]
+  Objective range  [1e+00, 1e+08]
+  Bounds range     [2e-02, 8e+00]
+  RHS range        [1e-01, 5e+01]
+
+Found heuristic solution: objective 2.234327e+10
+Presolve removed 4766 rows and 3314 columns
+Presolve time: 0.24s
+Presolved: 6076 rows, 5757 columns, 51634 nonzeros
+Variable types: 4835 continuous, 922 integer (922 binary)
+
+Root relaxation: objective 2.789377e+05, 3579 iterations, 0.09 seconds (0.17 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 278937.667    0   48 2.2343e+10 278937.667   100%     -    0s
+H    0     0                    374321.42385 278937.667  25.5%     -    0s
+H    0     0                    371214.83949 278937.667  24.9%     -    0s
+H    0     0                    325126.26888 278937.667  14.2%     -    0s
+     0     0 279796.183    0   63 325126.269 279796.183  13.9%     -    0s
+H    0     0                    319018.54597 279808.178  12.3%     -    0s
+     0     0 279808.178    0   66 319018.546 279808.178  12.3%     -    0s
+     0     0 279808.178    0   66 319018.546 279808.178  12.3%     -    0s
+H    0     0                    315959.42236 279808.178  11.4%     -    0s
+     0     0 279963.475    0   67 315959.422 279963.475  11.4%     -    0s
+     0     0 279974.953    0   65 315959.422 279974.953  11.4%     -    0s
+     0     0 279980.495    0   59 315959.422 279980.495  11.4%     -    0s
+     0     0 279980.495    0   59 315959.422 279980.495  11.4%     -    0s
+     0     0 280941.228    0   90 315959.422 280941.228  11.1%     -    0s
+     0     0 281193.719    0   90 315959.422 281193.719  11.0%     -    0s
+     0     0 281248.912    0   89 315959.422 281248.912  11.0%     -    0s
+     0     0 281249.870    0   83 315959.422 281249.870  11.0%     -    0s
+     0     0 281250.260    0   83 315959.422 281250.260  11.0%     -    0s
+     0     0 281250.260    0   83 315959.422 281250.260  11.0%     -    0s
+     0     0 282859.851    0   77 315959.422 282859.851  10.5%     -    1s
+     0     0 282878.946    0   81 315959.422 282878.946  10.5%     -    1s
+     0     0 282878.946    0   87 315959.422 282878.946  10.5%     -    1s
+     0     0 282883.164    0   82 315959.422 282883.164  10.5%     -    1s
+     0     0 282908.089    0   89 315959.422 282908.089  10.5%     -    1s
+     0     0 282908.089    0   89 315959.422 282908.089  10.5%     -    1s
+     0     0 282920.283    0   91 315959.422 282920.283  10.5%     -    1s
+     0     0 282920.283    0   91 315959.422 282920.283  10.5%     -    1s
+     0     0 282920.283    0   91 315959.422 282920.283  10.5%     -    1s
+     0     0 282920.283    0   90 315959.422 282920.283  10.5%     -    1s
+     0     2 282920.283    0   86 315959.422 282920.283  10.5%     -    1s
+H    4     8                    300179.49739 282920.283  5.75%   222    1s
+*  139   133              22    297854.80215 282920.283  5.01%   139    2s
+*  163   143              23    297638.58943 282920.283  4.95%   128    2s
+H  243   201                    295228.82728 282920.283  4.17%   120    2s
+H  338   262                    293945.88127 283903.019  3.42%   116    2s
+H  404   303                    293098.12703 283903.019  3.14%   105    2s
+H  495   404                    292133.34681 283903.019  2.82%  96.4    3s
+*  516   422              54    291143.09937 283976.925  2.46%  94.4    3s
+H 1166   551                    290553.31091 286088.385  1.54%  68.6    3s
+H 1185   551                    290551.73659 286088.385  1.54%  68.2    3s
+* 1366   486              52    288211.32589 286466.449  0.61%  63.9    4s
+* 1441   392              31    288168.66504 286466.449  0.59%  62.1    4s
+* 1485   392              42    287965.34257 286772.559  0.41%  62.0    4s
+* 1516   326              33    287943.16275 286959.824  0.34%  61.8    4s
+
+Cutting planes:
+  Gomory: 8
+  Cover: 36
+  Implied bound: 54
+  MIR: 109
+  Flow cover: 80
+  GUB cover: 3
+  Inf proof: 3
+  RLT: 15
+  Relax-and-lift: 7
+
+Explored 1898 nodes (104843 simplex iterations) in 4.40 seconds (7.24 work units)
+Thread count was 8 (of 16 available processors)
+
+Solution count 10: 287943 287965 288169 ... 293946
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 2.879431627479e+05, best bound 2.879431627479e+05, gap 0.0000%
+[RH state] QuESt/Egret storage detected: 1 units.
+[RH state] Extracting SocStorage at boundary t = 6
+[RH state] Carryover SoC GESS_0: 0.5000
+
+################################################################ 
+Solving fixed-commitment dispatch... 
+################################################################
+Fixing stitched solution to model...
+Read LP format model from file /tmp/tmpzb7ujjxh.pyomo.lp
+Reading time = 0.96 seconds
+x1: 43977 rows, 30282 columns, 499122 nonzeros
+Set parameter MIPGap to value 0.001
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 9.6 (Plow)")
+Gurobi Compute Server Worker version 13.0.3 build v13.0.3rc0 (linux64 - "Red Hat Enterprise Linux 8.10 (Ootpa)")
+
+CPU model: AMD EPYC 72F3 8-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 8 threads
+
+Non-default parameters:
+MIPGap  0.001
+
+Optimize a model with 43977 rows, 30282 columns and 499122 nonzeros (Min)
+Model fingerprint: 0x1876fccc
+Model has 7913 linear objective coefficients
+Variable types: 29057 continuous, 1225 integer (1225 binary)
+Coefficient statistics:
+  Matrix range     [8e-07, 1e+04]
+  Objective range  [1e+00, 1e+08]
+  Bounds range     [1e-03, 9e+00]
+  RHS range        [1e-03, 2e+04]
+
+Found heuristic solution: objective 7.305984e+10
+Presolve removed 40289 rows and 23637 columns
+Presolve time: 0.40s
+Presolved: 3688 rows, 6645 columns, 101930 nonzeros
+Found heuristic solution: objective 7.293972e+10
+Variable types: 6645 continuous, 0 integer (0 binary)
+
+Root relaxation: objective 1.213756e+06, 2128 iterations, 0.03 seconds (0.06 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    1213755.5757 1213755.58  0.00%     -    0s
+
+Explored 1 nodes (2128 simplex iterations) in 0.47 seconds (1.00 work units)
+Thread count was 8 (of 16 available processors)
+
+Solution count 2: 1.21376e+06 7.30598e+10 
+
+Optimal solution found (tolerance 1.00e-03)
+Best objective 1.213755575697e+06, best bound 1.213755575691e+06, gap 0.0000%
+RH Objective: 1213755.58
+RH Build Time (secs): 8.6151
+RH Solve Time (secs): 3460.7176
+Gurobi Solve Time (secs): 83.8556
+Dispatch Build Time (secs): 3.7779
+Dispatch Solve Time (secs): 4.5043
+################################################################ 
+RH solution complete 
+################################################################
+Solve times according to Gurobi: 83.85564398765564
+Fixed solution saved to: /home/vdiazpa/quest_PCM/RH_benchmark/runs/R045/remaining_horizon/outputs/RH_solution.csv
+Excel summary file saved to: /home/vdiazpa/quest_PCM/RH_benchmark/runs/R045/remaining_horizon/outputs/market_results_RH/PCM_RTS_GMLC_2026-12-01_09-45/simulation_summary.xlsx
+Results saved to: /home/vdiazpa/quest_PCM/RH_benchmark/runs/R045/remaining_horizon/outputs/market_results_RH/PCM_RTS_GMLC_2026-12-01_09-45
+
+Compute Server communication statistics:
+  Sent: 6.656 MB in 152 msgs and 6.90s (0.96 MB/s)
+  Received: 0.637 MB in 925 msgs and 3449.18s (0.00 MB/s)
+
+Job finished: 2026-12-01 09:46:09
+SUCCESS: Run R045 completed (Job 1669287).

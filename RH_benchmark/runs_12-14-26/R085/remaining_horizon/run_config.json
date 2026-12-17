@@ -1,0 +1,17 @@
+{
+    "run_id": "R085",
+    "system": "duke_revised",
+    "simulation_start": "2/10/2023",
+    "horizon_length": 24,
+    "solve_method": "RH",
+    "rh_window_mode": "remaining_horizon",
+    "fix_step_hours": 6,
+    "relax_l": null,
+    "mipgap": [
+        0.001
+    ],
+    "seed": [
+        1
+    ],
+    "run_directory": "/home/vdiazpa/quest_PCM/RH_benchmark/runs/R085/remaining_horizon"
+}

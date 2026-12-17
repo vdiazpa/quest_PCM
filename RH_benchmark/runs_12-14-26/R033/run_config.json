@@ -1,0 +1,23 @@
+{
+    "run_id": "R033",
+    "system": "RTS_GMLC",
+    "simulation_start": "2/10/2020",
+    "horizon_length": 24,
+    "solve_method": "RH",
+    "rh_window_mode": "fixed",
+    "fix_step_hours": 6,
+    "(F,L)": [
+        [
+            6,
+            10
+        ]
+    ],
+    "relax_l": true,
+    "mipgap": [
+        0.001
+    ],
+    "seed": [
+        3
+    ],
+    "run_directory": "/home/vdiazpa/quest_PCM/RH_benchmark/runs/R033"
+}

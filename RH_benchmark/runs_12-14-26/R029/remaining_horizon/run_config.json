@@ -1,0 +1,17 @@
+{
+    "run_id": "R029",
+    "system": "RTS_GMLC",
+    "simulation_start": "3/10/2020",
+    "horizon_length": 24,
+    "solve_method": "RH",
+    "rh_window_mode": "remaining_horizon",
+    "fix_step_hours": 6,
+    "relax_l": null,
+    "mipgap": [
+        0.001
+    ],
+    "seed": [
+        2
+    ],
+    "run_directory": "/home/vdiazpa/quest_PCM/RH_benchmark/runs/R029/remaining_horizon"
+}

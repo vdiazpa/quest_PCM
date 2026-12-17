@@ -1,0 +1,23 @@
+{
+    "run_id": "R058",
+    "system": "RTS_GMLC",
+    "simulation_start": "3/10/2020",
+    "horizon_length": 24,
+    "solve_method": "RH",
+    "rh_window_mode": "fixed",
+    "fix_step_hours": 8,
+    "(F,L)": [
+        [
+            8,
+            12
+        ]
+    ],
+    "relax_l": true,
+    "mipgap": [
+        0.001
+    ],
+    "seed": [
+        4
+    ],
+    "run_directory": "/home/vdiazpa/quest_PCM/RH_benchmark/runs/R058"
+}

@@ -1,0 +1,27 @@
+solver: gurobi
+mipgap: 0.001
+baseMVA: 100.0
+start_date: 2/10/2023
+end_date: 02/10/2023
+simulate_DA_only: true
+DA_lookahead_periods: 0
+RT_resolution: 60
+RT_lookahead_periods: 1
+run_RTSCED_as: MILP
+solve_pricing_problem: false
+branch_contingency: false
+load_timeseries_aggregation_level: area
+System Reserve: percentage
+Regulation Up: timeseries
+Regulation Down: timeseries
+Spinning Reserve: timeseries
+NonSpinning Reserve: None
+Supplemental Reserve: None
+Flexible Ramp Up: timeseries
+Flexible Ramp Down: timeseries
+storage_AS_participation_level: 4
+evaluate_degradation: false
+output_interval: monthly
+plotly_plots: true
+plot_ancillary_services: false
+plot_storage_details: true
