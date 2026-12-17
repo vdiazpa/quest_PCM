@@ -1,5 +1,11 @@
 #RH_utils.py
+import sys 
+from pathlib import Path
 
+# egret_src = Path(__file__).resolve().parent / "src" / "egret"
+
+# sys.path.insert(0, str(egret_src))
+# from egret.models.unit_commitment import _solve_unit_commitment
 from copy import deepcopy
 from pyomo.environ import *
 import time 
@@ -307,6 +313,8 @@ def run_RH(md_full, F, L, simulator, RH_opt_gap=0.01, solver_options = None, cac
     #for code profiling
     slice_time, build_time, rh_solve_time, t_dispatch_build, t_dispatch_solve = 0.0, 0.0, 0.0, 0.0, 0.0
 
+    gurobi_solve_times = 0.0 # accumulate gurobi returned solve time for every model. 
+
 
     for i, (window, fix_periods) in enumerate(zip(windows, fixes)):  #================== Main RH loop
 
@@ -350,15 +358,19 @@ def run_RH(md_full, F, L, simulator, RH_opt_gap=0.01, solver_options = None, cac
         #     print(attr, hasattr(model, attr))
         
         # # Sanity check for injections; save comparison of computed initial status vs. model init status
-        # if i==1: 
-        #     write_state_comparison_csv(init_states, md_window, model, filename="initial_state_comparison.csv")
-        #model.write(f"RH_window_{i+1}_model.lp", io_options={"symbolic_solver_labels": True})
+        if i<=1: 
+            # write_state_comparison_csv(init_states, md_window, model, filename="initial_state_comparison.csv")
+            model.write(f"RH_window_{i}_model.lp", io_options={"symbolic_solver_labels": True})
 
         #_____________________________________________/Solve
         t_rh_solve     = time.perf_counter()
-        simulator.egret_uc_solver(
+        mod, res, _ = simulator.egret_uc_solver(
             model, solver='gurobi', mipgap=RH_opt_gap, timelimit=None, solver_tee=True, symbolic_solver_labels=False, solver_options = solver_options, solve_method_options=None, relaxed=False)
+        # mod, res, _ = _solve_unit_commitment(
+        #     model, solver='gurobi', mipgap=RH_opt_gap, timelimit=None, solver_tee=True, symbolic_solver_labels=False, solver_options = solver_options, solve_method_options=None, relaxed=False)
         rh_solve_time += time.perf_counter() - t_rh_solve
+
+        gurobi_solve_times += res.solver.wall_time
 
         t_roll_local = window.index(t_fix1) + 1  # local index of t_fix1 in the window (1..len(window))
         init_states, fixed_vars = extract_init_state_and_fixed_from_model(model, t_roll_local, md_window, fix_vars=True)
@@ -385,17 +397,22 @@ def run_RH(md_full, F, L, simulator, RH_opt_gap=0.01, solver_options = None, cac
     t_dispatch_build = time.perf_counter() - t0_dispatch_build
 
     t_dispatch_solve0 = time.perf_counter()
-    simulator.egret_uc_solver(model, solver='gurobi', mipgap=RH_opt_gap, timelimit=None, solver_tee=False, symbolic_solver_labels=False, solver_options = None, solve_method_options=None, relaxed=False)
+    mod, res_disp, _ = simulator.egret_uc_solver(
+        model, solver='gurobi', mipgap=RH_opt_gap, timelimit=None, solver_tee=True, symbolic_solver_labels=False, solver_options = solver_options, solve_method_options=None, relaxed=False)
+    # mod, res_disp, _ = _solve_unit_commitment(model, solver='gurobi', mipgap=RH_opt_gap, timelimit=None, solver_tee=False, symbolic_solver_labels=False, solver_options = None, solve_method_options=None, relaxed=False)
 
     t_dispatch_solve = time.perf_counter() - t_dispatch_solve0
+
+    gurobi_solve_times += res_disp.solver.wall_time
 
     print("RH Objective:", round(value(list(model.component_data_objects(Objective, active=True))[0]),2))
     print("RH Build Time (secs):", round(build_time,4))
     print("RH Solve Time (secs):", round(rh_solve_time,4))
+    print("Gurobi Solve Time (secs):", round(gurobi_solve_times,4))
     print("Dispatch Build Time (secs):", round(t_dispatch_build,4))
     print("Dispatch Solve Time (secs):", round(t_dispatch_solve,4))
     print(f"{bar}", "\nRH solution complete", f"\n{bar}")
 
-    return model, None, fixed_sol, {"rh_build_time": build_time, "rh_solve_time": rh_solve_time, "t_dispatch_build": t_dispatch_build, "t_dispatch_solve": t_dispatch_solve, "rh_objective": value(list(model.component_data_objects(Objective, active=True))[0])}
+    return model, None, fixed_sol, {"rh_build_time": build_time, "rh_solve_time": rh_solve_time, "t_dispatch_build": t_dispatch_build, "t_dispatch_solve": t_dispatch_solve, "rh_objective": value(list(model.component_data_objects(Objective, active=True))[0])}, gurobi_solve_times
 
 
